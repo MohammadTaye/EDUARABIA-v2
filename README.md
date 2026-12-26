@@ -24,15 +24,16 @@ from the IDs with your own API key (~56 quota units for the 2,782 labelled comme
 
 | Model (trained on 2,282 human labels) | Accuracy | Macro-F1 [95% CI] | Macro-F1, 376 agreed items |
 |---|---|---|---|
-| Logistic Regression (TF-IDF word + char) | 0.734 | **0.707** [0.665–0.748] | 0.759 |
+| **MARBERTv2** (mean ± SD, 3 seeds) | 0.833 ± 0.004 | **0.822 ± 0.008** | 0.839 |
+| MARBERTv2 (3-seed ensemble) | 0.840 | 0.827 [0.789–0.858] | 0.845 |
+| Logistic Regression (TF-IDF word + char) | 0.734 | 0.707 [0.665–0.748] | 0.759 |
 | Linear SVM | 0.734 | 0.703 [0.660–0.745] | 0.766 |
 | Complement NB | 0.710 | 0.670 | 0.696 |
 | Keyword lexicon (no training) | 0.670 | 0.660 | 0.710 |
 | XGBoost | 0.694 | 0.654 | 0.727 |
 | Majority class | 0.382 | 0.184 | 0.215 |
-| MARBERTv2 | — | *see `notebooks/`* | — |
 
-Training the same linear models on AI-assisted labels for the **same** 2,282 comments lowers macro-F1 to 0.628–0.636
+MARBERTv2 is significantly better than every classical model (exact McNemar, Holm-adjusted p < 10⁻⁵) and better than Logistic Regression in all ten subjects. Training the linear models on AI-assisted labels for the **same** 2,282 comments lowers macro-F1 to 0.628–0.636
 (Table 9), and holding out each subject in turn does not lower performance (Table 10).
 All tables are in [`results/`](results/).
 
@@ -54,14 +55,14 @@ scripts/
   export_corpus_release.py       builds the public corpus files from the private collector output
   make_marbert_inputs.py         prepares the inputs of the MARBERTv2 notebook
 notebooks/EDUARABIA_MARBERTv2_human_labels.ipynb   fine-tunes MARBERTv2 on a Colab GPU
-results/                         tables and figure reported in the paper
+results/                         tables, figure and MARBERTv2 predictions/metrics reported in the paper
 DATASHEET.md                     datasheet (Gebru et al., 2021)
 ```
 
 ## Reproduce the benchmark
 
 ```bash
-git clone https://github.com/<user>/EDUARABIA-v2.git && cd EDUARABIA-v2
+git clone https://github.com/MohammadTaye/EDUARABIA-v2.git && cd EDUARABIA-v2
 pip install -r requirements.txt
 export YOUTUBE_API_KEY=your_key            # Colab: use the Secrets panel, never paste the key in code
 python scripts/hydrate_comments.py         # -> data/texts.csv
