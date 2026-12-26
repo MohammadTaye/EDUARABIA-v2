@@ -1,0 +1,7 @@
+model,accuracy,macro_f1,f1_negative,f1_neutral,f1_positive,macro_f1_lo,macro_f1_hi,macro_f1_376agreed
+Logistic Regression,0.734,0.707,0.554,0.767,0.801,0.665,0.748,0.759
+Linear SVM,0.734,0.703,0.549,0.764,0.795,0.66,0.745,0.766
+Complement NB,0.71,0.67,0.492,0.731,0.787,0.627,0.715,0.696
+Lexicon,0.67,0.66,0.596,0.684,0.701,0.616,0.702,0.71
+XGBoost,0.694,0.654,0.483,0.73,0.749,0.61,0.699,0.727
+Majority class,0.382,0.184,0.0,0.553,0.0,0.168,0.197,0.215

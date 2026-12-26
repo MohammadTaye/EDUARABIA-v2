@@ -1,0 +1,501 @@
+comment_id,subject,video_title,label,sentiment_annotator_1,sentiment_annotator_2,annotators_agree,adjudicated,category_annotator_1,category_annotator_2
+Ugy68GWFCS_8aw1it4Z4AaABAg,Chemistry," 1- هل الحياة ""صُدفة كيميائية""؟",negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgyXdsotYatnjDWnQwZ4AaABAg,AI_General,من الصفر لأول موظف ذكاء اصطناعي في 48 دقيقة (بدون برمجة),neutral,neutral,negative,False,True,Question_Content,Confusion_Difficulty
+Ugymvt8B6RLubmusTCh4AaABAg,Arabic_Grammar,لما يجيك سؤال إعراب,neutral,neutral,neutral,True,False,Off_Topic_Other,Personal_Experience
+UgzqGxujDqqAkIx5fSR4AaABAg,English_Language,بودكاست تعلم الإنجليزية للمبتدئين 🎧 | يوم عادي في حياتي – الحلقة 1,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugw7SB2w42db_WCdLi54AaABAg.9TZGEWPjNrC9TZHd3DuYKX,Biology,كيفية حل مسائل الوراثة,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxI9SzlA4r41PkQ6fR4AaABAg.A7dtrZkkKE8A7twT1wvCbO,Computer_Science,الدرس الثاني: ما هو الكمبيوتر وما هي وظائفة ومكوناته؟,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgyDOgBQYBiJVWjNNdV4AaABAg,Computer_Science,الفرق بين IDE و ال Text Editor: تعلم البرمجة من الصفر للمبتدئين ٣,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxWNAGhW9gPX7bwrKx4AaABAg,Medicine,الرسالة الأولى: تأملات في الطبيعة البشرية,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+UgwUs0qCtMA16s0l3vJ4AaABAg.A_wufnhFFa_Aa2b98vEPG4,Medicine,١- لماذا اخترعت الطبيعة الذكر والأُنثى؟,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugz4v7bfJiLY4Gv1NBR4AaABAg.AHc6KrNtyBzAHcIvK627ra,AI_General,الحقيقة: نحن لانعرف كيف يعمل أو يفكر الذكاء الاصطناعي! | #حقنة_تقنية,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgwJFJXsVOYoYrmRrtp4AaABAg.A8z9YnOy7scAA5eJlkiqeC,Islamic_Studies,مادة التربية الاسلامية للصف الاول متوسط : احكام التلاوة ( المدّ ),neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxhFpo9C8-JJD7a_D94AaABAg,English_Language,شرح اهم قواعد اللغة الانجليزية في ٢٥ دقيقة,neutral,neutral,neutral,True,False,Request_Resource,Question_Content
+Ugx51Nce6VX5CM75dNt4AaABAg,Islamic_Studies,قاعدة مهمة  في أصول الفقه : المفهوم و المنطوق ـ شرح مُبسط وجميل للشيخ سعيد الكملي,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgynT-twceGMPe8DyN54AaABAg,Biology,مراجعة الدعامة والحركة كاملة 🦴 | الجزء الأول وحل أسئلة | أحياء تالتة ثانوي عام وأزهر | د. محمد أيمن,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwMOLGNw2Wu16wHK8B4AaABAg,English_Language,شرح ضمائر الفاعل (subjective pronouns) | سلسلة تعلم اللغة الانجليزية الدرس 4,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgwZbtWHUkNAGBkNtEh4AaABAg.AWmg8nTD5HbAWpDyb2narQ,Physics,تحدي زيارة المحافظات .. اكتبوا اي محافظة تريدون نزورها هذه الايام ❤️ #الفيزياء #اكسبلور #سادسيون,positive,neutral,positive,False,True,Off_Topic_Other,Gratitude_Praise
+UgwTKKLCqm_CMZqmpFt4AaABAg,Medicine,نظرية التطور | 1- الطوفان العظيم أم التطور الطبيعي؟,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugw0P6IAOy6pkbL5Ea94AaABAg,Chemistry,مراجعة خمس نجوم عربي أولى ثانوي 2026 | ج١ من مراجعة ليلة الامتحان لأولى ثانوي مع جدو رضا الفاروق,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwHfQAVhdIz229XswZ4AaABAg,Chemistry,ذكريات ثانوية عامة ❤️ #اكسبلور #ثانويهعامه #تالتة_ثانوي #كيمياء #تحفيز #ثانوية_عامة,negative,negative,negative,True,False,Personal_Experience,Confusion_Difficulty
+UgxxHoIunO0nCdTD-014AaABAg,English_Language,خطة تعلم انجليزي  | دليلك الشامل لتعلم اللغة الإنجليزية,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwTMlBKxar2sx0Cmh94AaABAg,Mathematics,(1) شرح درس حل معادلات خاصة (الجزء الاول) - رياضيات العاشر جيل 2011 -الاستاذ باسل الصرايرة ,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugzzi-X-HVfpeefXlFx4AaABAg,English_Language,كيف تعلمت انجليزي بدون محاولة ؟,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgwysdCu38BD8oirbDZ4AaABAg,Computer_Science,كورس [week1 - 0] cs50 بالعربي |  تعلم لغة سي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxDb0BQH8Ij3tsR36x4AaABAg,English_Language,تعلم اللغة الإنجليزية من الصفر للمبتدئين - الدرس 15 - التعبير عن الماضي الجزء الثاني,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgyyuH6Aqi8wKdVp-7x4AaABAg,Medicine,اول محاضرة في مادة علاج العصب  | Endodontic Diagnosis,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwQv3cxxVfONrcEPDp4AaABAg.9JGiIqBlQQN9JmTAQT1-Ws,Arabic_Grammar,تعلم الفرنسية من الصفر للمبتدئين الدرس الأول 2 - تركيب الجمل بإحترافية,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwwfGwHvIzhKCT6mj94AaABAg.9S1GHcqNTwi9fg2KzkwqQ2,English_Language,كورس تعلم اللغة الانجليزية من الصفر للمبتدئين - الحلقة 2,neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgxBe-TlgU8BO91U5CR4AaABAg,Biology,٥- التكاثر (شرح + حل) 🌷| مراجعة ليالي الامتحان الجوهرية 2024 🎯🔥,positive,neutral,negative,False,True,Religious_Social,Confusion_Difficulty
+Ugx-Z6SZbNPloYoPiiJ4AaABAg,Physics,الدرس الأول في الفيزياء للسنة الأولى متوسط | الدارة الكهربائية وعناصرها ورموزها النظامية,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugxkt0alJ7yVXnSFSSp4AaABAg.AYJmlSH0RtIAYKZFAnNDQg,AI_General,تعلم الإنجليزية من الصفر | بودكاست للمبتدئين مستوى A1 – كلمات، جمل، ومحادثات,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyuPP0LKIZNmO3OHqN4AaABAg.AILTTKzjpGMAILaWaSdsGS,English_Language,جميع قواعد الانكليزي | 20 درجة |  مراجعة كونان - الثالث المتوسط,positive,neutral,negative,False,True,Answer_Help_Peer,Confusion_Difficulty
+UgwqEoFQ0LenrpvmOzR4AaABAg,AI_General,دليلك الشامل لــ ChatGPT من الصفر | كيفية استخدام تشات جي بي تي للمبتدئين,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgxdSQWleS7UB5o-Kbx4AaABAg.AccEHg8UXf9AccN9JLrDbL,Biology,احياء الرابع علمي 2027 | الفصل الاول بمحاضرة واحدة,neutral,neutral,neutral,True,False,Off_Topic_Other,Question_Content
+UgzXncvySVya8XF08lh4AaABAg,Islamic_Studies,تعلم التجويد في دقيقتين ( حكم القلقلة ),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugw4k5xMxUodvmOZUlx4AaABAg.AY4hGWZS2VAAY5ECwKTHXH,Islamic_Studies,مراجعة التربيه الدينيه الإسلامية | الصف الثالث الثانوي | 2026 | مع.يوسف علي فاروق,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugyqz1psymaDT8Mo2Wx4AaABAg,AI_General,تعلم الذكاء الإصطناعي في 3 أشهر | خريطة طريق تعلم الآلة 🚀,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxiOnaJogOZoLC5YqF4AaABAg,Arabic_Grammar,مراجعة ليلة الامتحان نحو تالته ثانوي ازهر ٢٠٢٦ علمي | مراجعة النحو كاملا | دكتور إبراهيم طناني,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugw5j4t5zICqIa2a4054AaABAg.AIVNdbOBOG5AIVXDxuahX-,English_Language,ليش ما تطورت في الانجليزي بعد سنين من التعليم؟,neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgyY51kNuKRchRO9jq54AaABAg,Medicine,الدرس 3 تاريخ: مساعي الانفراج الدولي -التعايش السلمي- شرح مبسط وشامل بكالوريا 2026 جميع الشعب,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgzTpF_2x7Z4-ABAV254AaABAg,Physics,معسكر مراجعة نصف الفصل الاول 3 ثانوي عام / ازهر /2027 / فيزياء,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgyBfldHgkuUWF-isK54AaABAg.9Dv-VVCdVID9IYDqVRxWsM,Islamic_Studies,(3) التفخيم و الترقيق (الجزء الأول) من حلقات التجويد المبسط للمبتدئين..الدرس الثالث,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgwYrSjJ0QhmD_liU014AaABAg,Chemistry,الكيمياء العضوية - الفصل السابع - اساسيات 4,negative,positive,neutral,False,True,Personal_Experience,Off_Topic_Other
+UgybnfTr4KIClETjlZN4AaABAg,Biology,احياء الرابع علمي 2027 | الفصل الاول | المحاضرة 1,negative,negative,neutral,False,True,Personal_Experience,Off_Topic_Other
+UgzMZIOjpFjPUqlMp7d4AaABAg,Physics,١٤- ثورة ميكانيكا الكم,positive,positive,negative,False,True,Personal_Experience,Confusion_Difficulty
+UgwCMWkQc_EpCmJVL7h4AaABAg,Mathematics,ملخص قواعد تكامل,negative,negative,neutral,False,True,Off_Topic_Other,Off_Topic_Other
+UgxzIBWIkaiTcSp9olt4AaABAg,Medicine,anatomy Blood vessels (CVS system) - تشريح الاوعية الدموية للكليات الطبية,neutral,neutral,negative,False,True,Question_Content,Criticism_Suggestion
+UgwzqsHwAvq2CQ8ok_B4AaABAg,English_Language,أقوى دورة تأسيس قواعد انجليزي فاليوتيوب مجانا,negative,negative,neutral,False,True,Personal_Experience,Off_Topic_Other
+Ugxe5e0QrhGT8EP5lBR4AaABAg.AbvHqN7e24JAcRcLArzAfc,Islamic_Studies,تعلم التجويد بطريقة عملية مبسطة ( 1 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد,positive,neutral,positive,False,True,Answer_Help_Peer,Answer_Help_Peer
+Ugx0CDhjfkdYWNsiaEl4AaABAg,Chemistry,الدحيح | الكربون,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxZYVElCW8doBDgqll4AaABAg.AGY4aRz_ZkiAQv7nrfPEBF,Medicine,نظرية التطور | 1- الطوفان العظيم أم التطور الطبيعي؟,negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgxJqq7q3sq_E8TWTA54AaABAg,AI_General,تعلم الذكاء الإصطناعي في 3 أشهر | خريطة طريق تعلم الآلة 🚀,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxcG_tv-weS_lyKweR4AaABAg,Chemistry,موازنة المعادلات الكيميائية علوم الصف الاول متوسط ص ٨٣ ، ست مريم,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxgO2mRCFRhwLFej6d4AaABAg,Computer_Science,تعلم البرمجة من الصفر - الدرس 1 -  إعداد واجهة العمل,negative,neutral,positive,False,True,Criticism_Suggestion,Gratitude_Praise
+Ugxm_bdVQXdtnEbo6XN4AaABAg,Biology,الاحياء - الفصل الاول (11) -دفعة 2027,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgzAdwloHwr4ABHaOjx4AaABAg,Mathematics,الصف الثالث الثانوي🔥الجبر كله🔥شرح وحل اسئلة امتحانات السنين السابقه🔥هدية من المستر #تالتة_ثانوي #جبر,negative,negative,neutral,False,True,Personal_Experience,Off_Topic_Other
+UgyJ56c1sSUXkN2-qQ94AaABAg.AVLnTxvJJmCAVMCNhO2Uh-,English_Language,تعلم تقرأ انكليزي من خلال 10 قواعد لفظ فقط 😳,negative,negative,neutral,False,True,Personal_Experience,Off_Topic_Other
+UgzHCbVfrzuVH7JPjpd4AaABAg,Arabic_Grammar,المحاضرة التأسيسية في البلاغة | لطلاب أولى وتانية وتالتة ثانوي دفعة 2026 | الأستاذ رضا الفاروق,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxHLVuUrRSG6H57eNJ4AaABAg,Chemistry,موازنة معادلة كيميائية (طريقة عبقرية) العلوم الفيزيائية 🧪السنة الثالثة متوسط ✅,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxE7rQX83FI8aeD4XZ4AaABAg,Mathematics,Calculus 1.1 | What is a Function? ما هي الدالة,positive,neutral,positive,False,True,Request_Resource,Request_Resource
+UgwPLEDYXswlhrfCuVN4AaABAg,AI_General,دليلك الشامل لــ ChatGPT من الصفر | كيفية استخدام تشات جي بي تي للمبتدئين,negative,negative,neutral,False,True,Criticism_Suggestion,Question_Content
+UgzwSFxlWfTO8pGJ4Yt4AaABAg.AcaSAxnsCffAcd8tglZQ5f,Biology,احياء الثالث متوسط 2027 | الفصل الاول بمحاضرة واحدة,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgyKpCEZHsaBApaRS114AaABAg,Mathematics,درس الجدول الدوري علوم أولي اعدادي 2027 | شرح الدرس التاني بالكامل | رودينا محمد,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy55UDVXN9_Rd37B6N4AaABAg.A_SXrHb_n9lA_UavmvYioA,Chemistry,شرح تفاعلات الإحتراق والتلوث البيئي🔥| الدرس التانى علوم تالته إعدادي المنهج الجديد2027| رودينا محمد ,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+UgzXShwjs-iVHfyWodR4AaABAg,Biology,هل حل كتب كتير في الأحياء مفيد فعلًا؟ 🤔 #احياء_ثالثة_ثانوى #ثانوية_عامة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzQBT64vZ7SyHjgand4AaABAg,Physics,تفسير ميكانيكا الكم عن وعينا كبشر..فرضية الوعي الكمي هتسحلك فكريا,positive,neutral,negative,False,True,Criticism_Suggestion,Criticism_Suggestion
+UgwbaVKk0BT3vfktPZ94AaABAg,Islamic_Studies,01 (منهج السالكين - الطهارة 1-5) لفضيلة الشيخ أ.د.عبدالسلام الشويعر,neutral,neutral,neutral,True,False,Answer_Help_Peer,Religious_Social
+UgwDZPSsEgtPPYSNX_x4AaABAg,Physics,جميع الخرائط المتوقعة في البكالوريا 2025 لكل الشعب 🔥🗺️ | ما تفوّتش هذا الفيديو 😎,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgxpB6hgzpdmvQ1d-ip4AaABAg.AXpt-0iVk5fAXq-GqY2AAV,Arabic_Grammar,مراجعة ليلة الامتحان في النحو| للشهادة الثانوية الأزهريّة| علمي وأدبي| د. سعيد الفقي ,negative,negative,neutral,False,True,Confusion_Difficulty,Personal_Experience
+UgyRLFYH0lTXctDRr0d4AaABAg,Computer_Science,مكونات الكمبيوتر | مقدمة  في علوم الحاسب,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugy1QNkJRGE51yOz4Rt4AaABAg,Mathematics,ملخص قواعد تكامل,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugymknq4ir_ysgUHBXR4AaABAg,Physics,ميكانيكا الكم│3│الاتصال الشبحى│كابوس اينشتاين | التشابك الكمى,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgyAPqlhHdL76zYHGP54AaABAg,Medicine,General anatomy - muscles chapter (muscular system) علم التشريح المحاضرة الخامسة العضلات,negative,negative,negative,True,False,Criticism_Suggestion,Confusion_Difficulty
+UgyTnz5SebyFQwWoO_t4AaABAg,Chemistry,كيمياء | الفصل الاول | 2027 | محاضرة 3 | السادس العلمي,neutral,neutral,negative,False,True,Personal_Experience,Confusion_Difficulty
+UgwdONak5xuSQxJRWr54AaABAg,Computer_Science,كورس جافا سكريبت كامل بالعربي | المحاضرة  الأولى,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyN34vbBg0kdiy6KN14AaABAg,Chemistry,شرح تفاعلات الإحتراق والتلوث البيئي🔥| الدرس التانى علوم تالته إعدادي المنهج الجديد2027| رودينا محمد ,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+Ugz6oo5gI2GyoIDmDf54AaABAg,Medicine,الدرس الرابع: من الثنائية القطبية إلى الأحادية القطبية | شرح مبسّط لبكالوريا 2026 لجميع الشعب 🔥📘 ,neutral,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+UgyvNAhFqNUBJG6Q1yZ4AaABAg,Biology,المحاضرة (1) | التهجين الأحادي. ,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+UgwEQlmJj1MTsOlyAwh4AaABAg,Chemistry,امتحان صعب ولا سهل؟ | تحليل امتحان الكيمياء دفعة 2025 | مستر خالد صقر,neutral,neutral,neutral,True,False,Answer_Help_Peer,Question_Content
+UgyfJwqcrOZm5ONhTmt4AaABAg,Mathematics,أسهل و أبسط شرح للدرس الاول للثالثة إعدادي - الجدور المربعة - 2026/2027-les racinnes carrées,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxSbbWOM6fm8QjrpkN4AaABAg,Physics,شرح درس الدوائر الكهربية🔥(الطاقة والقدرة )| علوم تالته اعدادى ترم اول منهج جديد 2027 | رودينا محمد,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgxW_FDsV42NMo1FZuB4AaABAg,Arabic_Grammar,المراجعة الغيثيّة للقواعد | الدرجة الكاملة |السادس الإعدادي| بمحاضرة واحدة فقط (7⏱️)#غيث_العتابي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxuR8tAB54KU4LMCJ94AaABAg,AI_General,كورس - مقدمه في الذكاء الاصطناعي -  الحلقه الاولي,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+Ugw7t4pRTbwqC5Oz4Al4AaABAg,Chemistry,الفصل الثاني درس 5  كيمياء السادس العلمي الأستاذ هاشم الغرباوي منهج 2026,neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgyIv1loBkyB8LfDqRt4AaABAg,English_Language,كيف تعلمت انجليزي بدون محاولة ؟,negative,neutral,positive,False,True,Answer_Help_Peer,Answer_Help_Peer
+UgzgrT9A1KUrqyMDQhV4AaABAg.ANunM7Xh55LAO9Ydp5DuOX,Chemistry,شرح نظري الباب الثاني بالكامل في محاضرة واحدة | كيمياء ثانوية عامة 2026 مع د/ عبدالله حبشي,neutral,neutral,negative,False,True,Question_Content,Confusion_Difficulty
+Ugw_718b_4h5VAkfXed4AaABAg,Islamic_Studies,المُراجعة المُركزة 26 | التربية الإسلامية | الأبحاث ج1,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgwKGl1fAK2KYc_IXe54AaABAg,Biology,المراجعة المركزة - الاحياء - الفصل الثاني,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgyS9bk2oOA_MJPElFF4AaABAg,Medicine,Skull Anatomy | اسهل طريقة لفهم  تشريح الجمجمة  Part [ 1/2 ],positive,positive,positive,True,False,Gratitude_Praise,Personal_Experience
+UgzWj3bqxDrGhb79AeN4AaABAg.Ac3w9eZvVjRAc6IvKnHoQW,Medicine,General anatomy - muscles chapter (muscular system) علم التشريح المحاضرة الخامسة العضلات,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgwCBBWSvJ5RzB3NL4R4AaABAg.AF8QT2ePjGNAHTA9VbdAQk,Computer_Science,جربت اصنع محتوى لمدة 7 أيام بالذكاء الإصطناعي 😎!,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgxJ4B-VJvOQ7Rzyx0F4AaABAg,Physics,تليسكوبات ناسا | تليسكوب جيمس ويب | آلة الزمن,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgxegLt9wXeZ8YbSrS94AaABAg.8wvj00My5Es92MQz1zDAKO,Physics,حقيقة الارض المسطحة │2│ حقيقة دوران الارض │ القوى الوهمية,negative,negative,positive,False,True,Criticism_Suggestion,Gratitude_Praise
+Ugwsoqt0Zzcfsz2_Xux4AaABAg,English_Language,شرح كل أزمنة المضارع في الانجليزي All Present Tenses.,neutral,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+UgwCRDUrgdtMgYfn4_N4AaABAg,Islamic_Studies,أحكام التلاوة / للصف الأول متوسط /الجزء الأول/المد الأصلي ( الطبيعي )/التربية الإسلامية بأسهل الطرق,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgycBvvEWMiBv-HK4A14AaABAg.9JzK_9LS_KKA5kgqNRXm4o,Arabic_Grammar,تعلم الفرنسية من الصفر للمبتدئين الدرس الأول 2 - تركيب الجمل بإحترافية,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyHmlnQQxhm9qyf8Ml4AaABAg,English_Language,المضارع البسيط في اللغة الانجليزية : شرح زمن الحاضر البسيط من قواعد اللغة الانجليزية : المضارع ✅,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgyydY8h8A4c6NoPRH14AaABAg,Biology,احياء الرابع علمي 2027 | الفصل الاول | المحاضرة 1,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+Ugz7tzFc_Co4_AVfJ4x4AaABAg,English_Language,تعلم اللغة الإنجليزية من الصفر:  أنواع المشروبات باللغة الإنجليزية,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgxCNrKTSywZFs1ONBV4AaABAg,Arabic_Grammar,مراجعة ليلة الامتحان بلاغه تالته ثانوي ازهر ٢٠٢٦ علمي | مراجعة البلاغه كاملة | دكتور إبراهيم طناني,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwALpQnMU4U1zeMIUp4AaABAg,English_Language,ليش ما تطورت في الانجليزي بعد سنين من التعليم؟,neutral,neutral,neutral,True,False,Criticism_Suggestion,Question_Content
+Ugzz1E-U-3gxlUTLf8p4AaABAg.AOEb_5yipIWAP8be_2TAxr,Islamic_Studies,قواعد التجويد الآن مخالفة لقراءة الرسول ﷺ ، لأنه أدخل عليها... | الشيخ ابن عثيمين,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgxyjJQ77jgUADIwvPJ4AaABAg,Islamic_Studies,مبادئ علم التجويد |تيسير التجويد الحلقة الأولى | صهيب عبدالله البيومى,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugx-PTayECzu08_V2nl4AaABAg,English_Language,شرح الوحدة السابعة من  كتاب اللغة الانجليزية الأساسي الصف الثاني عشر التوجيهي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugwr90ynplJIBdxbb2Z4AaABAg,Chemistry,المراجعة المركزة | الفصل الاول | 2027 | كيمياء السادس العلمي,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+Ugy86sAE-6PPKG4ZB6x4AaABAg.AVxImTeU7BbAW8G2sRMgXu,Chemistry,المراجعة المركزة || مراجعة الفصل الاول || بمحاضرة واحدة فقط,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+UgwsPxL0x2vKVFmy4l54AaABAg.AIPP8UQ3Km6AIQ9a-7ttLk,English_Language,جميع قواعد الانكليزي | 20 درجة |  مراجعة كونان - الثالث المتوسط,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+UgySXc22cVAcSM2o7-t4AaABAg,Biology,الوراثة || الدرس الثالث 2026,positive,positive,neutral,False,True,Personal_Experience,Off_Topic_Other
+Ugy62RXjyK47jscFtWh4AaABAg,Mathematics,رياضيات أولي ثانوي بكالوريا 2027 الدرس الأول مقدمة عن الأعداد المركبة المنهج الجديد ll الحصة الاولي,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgwRTMRpALGXmscPE7t4AaABAg.9vNDn8wor-m9vPgDMnLwoy,AI_General,تعلم الذكاء الاصطناعي  (هذا ما سأفعله لو بدأت من جديد!) | Machine learning ـ,neutral,neutral,neutral,True,False,Answer_Help_Peer,Personal_Experience
+UgwxhwdoQK9KAGvaCrF4AaABAg.AYZA2CxZQQGAYZMeyv0nvb,Arabic_Grammar,الجولة الثانية من الضربة القاضية 2026 | مراجعة الجزء الثاني من النحو تالتة ثانوي مع جدو رضا الفاروق,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzyJJt7aTZcuqCQcnJ4AaABAg,Computer_Science,كورس [week0 - 2] cs50 بالعربي | النظام الثنائي binary,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgwXN_yA8-19epPOpoR4AaABAg.AXg9M9DL3V0AXgCpl3F50U,Mathematics,مراجعة ليلة الامتحان جبر وإحصاء ثالثة اعدادي لايف🚨حل امتحان متوقع 100%✅,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgzaT9sf09oSHyCfyhN4AaABAg,Biology,المحاضرة (1) | الفصل الثاني 2027.,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugzpk752cMY8-cwL1_14AaABAg.ALI-QBS9YkgALIITU3nglV,Chemistry,الفصل الثاني درس 15  كيمياء السادس العلمي الأستاذ هاشم الغرباوي منهج 2026,positive,neutral,positive,False,True,Answer_Help_Peer,Answer_Help_Peer
+UgyRl3t2YECjiRrNAAx4AaABAg,English_Language,كيف أتعلم اللغة الإنجليزية بسرعة؟ أفضل طريقة مجربة من ١٢ خطوة من أكبر قناة في العالم,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgyYyQC7bq0b-G5H5zh4AaABAg.AXlIejL1I8UAXlJGjfYy0G,Arabic_Grammar,مراجعة ليلة الامتحان في النحو| للشهادة الثانوية الأزهريّة| علمي وأدبي| د. سعيد الفقي ,positive,positive,neutral,False,True,Gratitude_Praise,Religious_Social
+UgxVe72Lf90He_3aIF94AaABAg,AI_General,الدرس الأول تاريخ: بروز الصراع وتشكل العالم 🌍 | الحرب الباردة 🔥 | بكالوريا 2026 جميع الشعب,neutral,neutral,neutral,True,False,Off_Topic_Other,Personal_Experience
+UgzjbiyBMySh-COKXmV4AaABAg,English_Language,a an the شرح ادوات التعريف في اللغة الانجليزية : شرح قاعدة a an the  الجزء الثاني ✅,positive,positive,negative,False,True,Gratitude_Praise,Criticism_Suggestion
+UgyAgIVUmBlHXeaUyQN4AaABAg,AI_General,حمل واستخدم الذكاء الاصطناعي بدون انترنت 😍🔥,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgyDwAv-xe_SvcvGNQZ4AaABAg,Computer_Science,الدرس الثاني: ما هو الكمبيوتر وما هي وظائفة ومكوناته؟,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzwqA92AFxF6RRn4zx4AaABAg.AULZemC7qHMAUPsACKASMP,Physics,فيزياء الثالث متوسط | الفصل سادس | ( الكهربائية والمغناطيسية ) - محاضرة 1,negative,negative,negative,True,False,Personal_Experience,Criticism_Suggestion
+UgzNX4P2OD5qbmLOrBR4AaABAg.AXgWWECLbKUAXgvaCPzW_k,Mathematics,مراجعة ليلة الامتحان جبر وإحصاء ثالثة اعدادي لايف🚨حل امتحان متوقع 100%✅,positive,neutral,negative,False,True,Answer_Help_Peer,Confusion_Difficulty
+Ugz6eo-eSPqH5MWprat4AaABAg,Physics,شرح درس الدوائر الكهربية🔥(الطاقة والقدرة )| علوم تالته اعدادى ترم اول منهج جديد 2027 | رودينا محمد,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugw80cQjQd6CabZRJJ14AaABAg,Chemistry," 1- هل الحياة ""صُدفة كيميائية""؟",positive,positive,neutral,False,True,Gratitude_Praise,Question_Content
+UgxkRdqM9mbyD0LW9hd4AaABAg.AHetSQbnPUXAKxW7wL6fjo,Computer_Science,كورس لغة بايثون في 300 دقيقة | برمجة من الصفر,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgzKjg3FMPy1bib3eWt4AaABAg,English_Language,إزاي تتقن أزمنة الفعل في الإنجليزي - ج1,positive,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgxyDcovck5NL6yvDnF4AaABAg,Arabic_Grammar,قواعد اللغة العربية  الثالث المتوسط | الجزء الأول بمحاضرة واحدة فقط |غيث العتابي | #2026 🤍شاركوها,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+Ugy69nDJ9p0LTs4RtXN4AaABAg,Medicine,الانعاش القلبى الرئوى الاساسى (لكل الناس) / Basic life support,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+Ugy4WrM_BnBlnx_z5DR4AaABAg,Medicine,Endocrine physiology -1 القصر العيني,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgzkxK6i87NcEhBxOe54AaABAg.Ac4m40n2hebAcGa1o-OWjH,Mathematics,مراجعة الوحدة الثانية جبر تالتة إعدادي 2027 | شرح وحل كامل مع مستر محمد هاني,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+UgzPfPRW60JqzvZ0wut4AaABAg.AU7kfntSAIUAU8pl5_wy8w,Biology,المحاضرة (1) | التهجين الأحادي. ,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgzHdkdrIryMTn6LERZ4AaABAg,Islamic_Studies,أحكام التلاوة / للصف الأول متوسط /الجزء الأول/المد الأصلي ( الطبيعي )/التربية الإسلامية بأسهل الطرق,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgycrYUZtRfYAVvwdbZ4AaABAg.ADz-QDQkPh-ANuM4Ycm8E3,English_Language,خطة تعلم انجليزي  | دليلك الشامل لتعلم اللغة الإنجليزية,negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgyYbQ1takYjiRaY_OV4AaABAg,English_Language,كيف ادرس امتحان انجليزي توجيهي وأنا ضعيف فيها وما عندي أساسيات (الوفاء في اللغة الإنجليزية),negative,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+UgxluAlJBjdNJL6wxN94AaABAg.ALDp0Q2QR5nALGMX6tmt-B,AI_General,سبع معلومات لا تشاركها أبدا مع الذكاء الاصطناعي .. ما هي؟ | تواصل,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwITfVHEx7n0Qw_RUx4AaABAg.A_0nkWAHiLlA_8dcYPmMw-,AI_General,كم المدة اللي تحتاجها لتعلم الانجليزي من الصفر للاحتراف؟,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxjhjVi3OhI4DnJGOZ4AaABAg,Medicine,تشريح الذراع,positive,positive,neutral,False,True,Personal_Experience,Personal_Experience
+Ugwmyk6Rt4g-xcX17i54AaABAg.ANLYn-Eb2FDANLeY3JDWMI,Mathematics,الكورس التأسيسي لمادة الرياضيات🔥المرحله الثانويه🔥محاضرة (1)🔥هاام جداا #كورس_التأسيس,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+Ugz-t6AXy1Ceu73WCFZ4AaABAg,Physics,التيار الكهربي (الجزء الأول) | شدة التيار وفرق الجهد والمقاومة | علوم ثالثة إعدادي | أحمد هشام ,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy2q5pb69-NuHWRhm14AaABAg,AI_General,تعلم الذكاء الإصطناعي في 3 أشهر | خريطة طريق تعلم الآلة 🚀,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugzv65F5WpTQf6TzOBV4AaABAg,Computer_Science,هل الافضل ان اتعلم c++ ام اتعلم cs50 | و هل cs50 هو منهج تأسيس ام ماذا؟ | اسئلة و اجابة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzafV4F3YodSyx2wDp4AaABAg,Biology,مراجعة الدعامة والحركة كاملة 🦴 | الجزء الأول وحل أسئلة | أحياء تالتة ثانوي عام وأزهر | د. محمد أيمن,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugz9aZcOdvxVbOvXL214AaABAg,Chemistry,مراجعة العضوية  | مقدمة العضويه - الألكان - الألكين - الألكاين ✅❤️🔥,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+Ugz3fNWxwOtaOPQSUMN4AaABAg.AZqmlos0FxrA_BGvgd7ATc,English_Language,تعلم تقرأ انكليزي من خلال 10 قواعد لفظ فقط 😳,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+Ugw_W5TFwpREMio_rHh4AaABAg,Medicine,الدحيح - كيف يتعلم الأطباء؟,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+Ugw5CuBkFEjKfPFZOlZ4AaABAg.9cd8bTljXeH9cdFlpp8iL1,Arabic_Grammar,كيف تعرب ؟ تعلم الإعراب من البداية . سلسلة تعلم الإعراب 7,neutral,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+UgzhUVwdLF2ldQMMsHt4AaABAg,Computer_Science,تعلم لغة بايثون من الصفر الى الاحتراف | كورس كامل,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwttYDGDTiX_WcbdDd4AaABAg,Arabic_Grammar,مشوني من شغلي في مييتنج نص ساعة… ومش زعلان!,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+Ugy7tDcIn5Pcwz-_PA94AaABAg,Arabic_Grammar,تعلم الفرنسية من الصفر للمبتدئين الدرس الرابع 4 - تركيب الجمل بإحترافية,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwvnQPFVgjU8iHwTaR4AaABAg.AZ7ZXcL4SHnAZz5DaEFMme,Computer_Science,تعلم البرمجة من الصفر - لغة البايثون,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgzRCzOFkHGS-31GR2x4AaABAg.9kcnfw9n_0e9oaMGA0OsvA,AI_General,كورس شامل لتعلم اللغة الانجليزية من الصفر للمبتدئين كورس كامل من البداية الى الاحتراف : الحلقة 21,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+Ugx-dAxAL6M2Cdx1Rwd4AaABAg.9w2ak22i0pA9wDGRxsrOs8,Medicine,أول حلقة من كورس المصطلحات الطبية I medical terminology,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgyPD-KbS7EQu6rPsKt4AaABAg,Computer_Science,تعلم البرمجة | شرح بايثون | مقدمة كاملة في البرمجة من الصفر - Programming Crash Course with Python,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzfDc6NKg7klZT-BXt4AaABAg,Computer_Science,لغات البرمجة والفرق بينهم : تعلم البرمجة للمبتدئين من الصفر ٢,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxZvw1ld29aB4bb-hx4AaABAg,Mathematics,مراجعة ليلة الامتحان جبر وإحصاء ثالثة اعدادي لايف🚨حل امتحان متوقع 100%✅,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+Ugx6K6vvY06CBWKqJFJ4AaABAg,English_Language,جمل إنجليزية للمبتدئين جدا 🇺🇸 🇬🇧,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugx1fpqN8bQJMlkO1FV4AaABAg.ARYrglKA-BtASdv4UpSPR1,Arabic_Grammar,تعلم الإعراب بسهولة,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwY6RFDTx5kGpiR5E94AaABAg,AI_General,تعلم الذكاء الإصطناعي في 3 أشهر | خريطة طريق تعلم الآلة 🚀,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxP67wq0GxnF20YjXJ4AaABAg.AJdanf3li67AJsMpLQrBFM,Physics,المراجعة النهائية للدوائر الكهريبة | الدحيح,negative,neutral,negative,False,True,Answer_Help_Peer,Confusion_Difficulty
+UgwOzEonFZnRNvNwwId4AaABAg.AVA0YbaITPKAVHqI5BPKxi,Islamic_Studies,تعلم التجويد بطريقة عملية مبسطة ( 1 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+Ugy-xSoiMpIDo588FyF4AaABAg.9ct38GEjSrU9e2CTV42PIn,Computer_Science,تعلم بايثون من الهاتف وفي ساعة واحدة فقط !!,negative,neutral,negative,False,True,Request_Resource,Confusion_Difficulty
+UgwxEVmPyvYFnIU5xwN4AaABAg.AYCsJCHnBvFAYEj5xbqaS0,Islamic_Studies,ملخص شامل⛔ لمادة التربية الاسلامية 🕌| للصف التاسع 9️⃣| أ. أسامة عجاجة🥇منصة لبيب التعليمية🎓📱,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgzB5MRVgxHQebF37FV4AaABAg,Biology,الدرس السادس || احياء السادس العلمي 2027,positive,positive,neutral,False,True,Gratitude_Praise,Answer_Help_Peer
+Ugyi_AS1pFOynx2GazF4AaABAg,Mathematics,شلون ادرس الرياضيات #رياضيات,neutral,neutral,negative,False,True,Personal_Experience,Confusion_Difficulty
+UgyI2pJNGMA_A3ieYxV4AaABAg.AXisQdG_awwA_9WaQZNgBO,Mathematics,مراجعة ليلة الامتحان جبر الصف الثالث الإعدادي ترم ثاني ll لن يخرج عنها الامتحان ✅,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgwdS938zS43EEJ49yx4AaABAg.A5vXfm933qdA5xTOkd7g_y,Biology,٥- التكاثر (شرح + حل) 🌷| مراجعة ليالي الامتحان الجوهرية 2024 🎯🔥,negative,negative,neutral,False,True,Off_Topic_Other,Off_Topic_Other
+Ugz9aSotWyP0mXbpts54AaABAg,Computer_Science,احذر كورس CS50 هو ليس كورس تأسيسي,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgxUqhe6hPrtSeqbVyV4AaABAg,Biology,الوراثة وتنوع الصفات | علوم الصف الثالث الإعدادي | 2027 مع مستر أحمد هشام (العرّاب),neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgyTMM53tnD2uhC_IGV4AaABAg,Medicine,المحاضره الأولي [العظام-bones]  -تشريح -Anatomy ,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgyvOVjD3t0v6x2pi8B4AaABAg.A0bmHdLhmLwABJfLBGBsxw,Computer_Science,الخوارزميات وحل المشاكل,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugw3Iizg_1RCddPbwul4AaABAg,Physics,شرح درس التيار الكهربي تالتة إعدادي 2027 | الدرس الاول الوحدة التانية المنهج الجديد | رودينا محمد,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy3l5VWg4SlRO45RU14AaABAg.AKtOXXF5qkOAKtPB0ojw7M,AI_General,الفيزياء الكهربية |1| كيف اكتشفت الكهرباء | من سحر الكهرمان الى قانون كولوم,negative,neutral,negative,False,True,Answer_Help_Peer,Confusion_Difficulty
+UgwLNZJ9DOynNrXfGf54AaABAg.APvegBCT6XUAQB7MRADELj,Physics,المراجعة النهائية للدوائر الكهريبة | الدحيح,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgyvxkhNDpcC_m1l0lV4AaABAg,Computer_Science,كورس مقدمة عن أساسيات البرمجة للمبتدئين ||  محو الأمية البرمجية,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugxp9lY-aUkYJCazDR14AaABAg.9dejY7ewbgz9nCEFKIt3_m,Medicine,تشريح الذراع,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgzbgjmiiUe0Ljs9Tmh4AaABAg,Computer_Science,شرح الفرق بين IDE و Code Editor: تعلم البرمجة من الصفر  ٥,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwXIRggTo8Ztrfeq6x4AaABAg,Islamic_Studies,تعلم التجويد في دقيقتين ( أحكام النون الساكنة والتنوين 01),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugxxes0w6Dq10yLiFt94AaABAg.AaSsqG-bvr2AaTDQj0HKRN,Mathematics,درس الجدول الدوري علوم أولي اعدادي 2027 | شرح الدرس التاني بالكامل | رودينا محمد,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+UgzPGnuHeVv4QuvaZf54AaABAg,AI_General,هذه الطريقة تجعلك تتحدث الإنجليزية خلال أيام,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy0I8TsLjUkrloKONN4AaABAg.AcSZiuqDxoCAcacBDxOH2y,Medicine,كيف تذاكر مادة التشريح وتحصل على تقدير امتياز,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+Ugzk4DpHQrUGp61vI4N4AaABAg,AI_General,أول درس لتعلم اللغة الإنجليزية 💥💥 أسهل طريقة لتعلم اللغة الإنجليزية⚡️⚡️,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugyx2BvZ5Eot187qfmp4AaABAg.9ZjBNV6HSh-9fsZHQ8v2JK,Physics,حقيقة الارض المسطحة │2│ حقيقة دوران الارض │ القوى الوهمية,neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgxMy7nGxBn98b-m_Rp4AaABAg.A_z0e3-aFkfAaE4ifR_Nmz,English_Language,كورس تعلم اللغة الانجليزية من الصفر للمبتدئين - الحلقة 1,negative,negative,neutral,False,True,Personal_Experience,Personal_Experience
+Ugy41PNCEh7dVNUX9v14AaABAg.AP_A8aVt_n0AP_AXnrV3B6,Physics,النفق الكمومي | ظاهرة غريبة تتحدى قوانين الفيزياء | باختصار,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+Ugx62xKkPxknAMG3zbN4AaABAg.AGzxlprw3PMAIb9SKo7UWW,English_Language,تعلم اللغة الإنجليزية من البداية,positive,neutral,positive,False,True,Answer_Help_Peer,Answer_Help_Peer
+UgxnB1SvmshwrVpBsh14AaABAg.AShirm_n24uASic0ZwypVi,Biology,الوراثــة || الدرس الاول 2026,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugx-qziYhoLcI56Q8fl4AaABAg,AI_General,الفيزياء الكهربية | ٢ | صراع جلفانى و فولتا | الخلية الجلفانية | بطارية فولتا  | الاكسدة والاختزال,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgxCzXwkrklev97caIx4AaABAg.Ad9Xkw_ipIgAdErQNMl9P4,Biology,الوراثة وتنوع الصفات | علوم الصف الثالث الإعدادي | 2027 مع مستر أحمد هشام (العرّاب),neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgwElZBinED0Ssr9aDN4AaABAg,Physics,أقوى النصائح باش تجيبو ف الرياضيات و الفيزياء  فالجهوي 20/20 ✅️كيف داز النهار الاول ؟ .,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxYlMzd11rLejFu7fR4AaABAg,AI_General,تعلم اللغة الإنجليزية من الصفر للمبتدئين الدرس الاول 1 - تركيب الجمل بإحترافية,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgySVQHyKsjtCK8ucqB4AaABAg,AI_General,هل كنت تعرف ان هذي الاشكال فن رقمي🤯😂!!؟ #شورت #شورتس #shorts #short #فن_رقي #انترنت #رسم,negative,negative,negative,True,False,Personal_Experience,Confusion_Difficulty
+UgxwbJQjVxONcInoDJ94AaABAg,Islamic_Studies,مفاجأة أحكام التجويد في فيديو واحد بطريقة مبسطة في أقل من نصف ساعة وتحدي,positive,positive,neutral,False,True,Gratitude_Praise,Religious_Social
+UgysAoppbCEaJyknBO94AaABAg,Biology,مسائل الوراثة بمحاضرة واحدة !,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgzLlJ0ETvvo7RhCJJB4AaABAg,Chemistry,تفاصيل خطة ليالى الامتحان للكيمياء 2026 للمنهج كاملاً مع توقعات مهمة | مستر خالد صقر,negative,negative,negative,True,False,Personal_Experience,Confusion_Difficulty
+UgwDwqUN_TukJPwoo_F4AaABAg.AKGbVipbjwOAMVN8ZOBoza,Computer_Science,الدرس الثاني: ما هو الكمبيوتر وما هي وظائفة ومكوناته؟,neutral,neutral,negative,False,True,Question_Content,Confusion_Difficulty
+UgxgVx3FkJTE87EeL9l4AaABAg.9QgkjcJPeqR9Qh7kmIGhy5,Chemistry,طلاب الثالث متوسط شلون تحل المعادلات الكيميائية,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+Ugygv2smR_CDDSi2dd94AaABAg.AK7Ne7x1cCtAK7S21_wmOZ,Mathematics,الصف الثالث الثانوي🔥تفاضل وتكامل🔥ليلة الامتحان🔥الزتونه🔥شرح وحل #التفاضل_والتكامل #ليلة_الامتحان,negative,negative,neutral,False,True,Off_Topic_Other,Off_Topic_Other
+UgyGvbePBXfvzSzH_np4AaABAg,Islamic_Studies,الاسلامية للسادس الاعدادي/ محاضرة 1/ ست نسرين الملائكة,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxMOEqWliVph-Ehddt4AaABAg,Medicine,سابع حلقة من كورس أساسيات التشريح | Basic Anatomy | Cardiovascular system,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugw_gSgIFs40qBmfaBd4AaABAg,AI_General,التحليل إلى العوامل الأولية باستخدام طريقة القسمة المتكررة - Prime Factorization - Repeated Division,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwZdT7sYoNyDM-4W9l4AaABAg,Chemistry,كيمياء الثالث متوسط 2027/ الفصل الاول/ المحاضرة7 الجدول الدوري والدورة والزمرة,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgxtRdxZvmebSEKgpxx4AaABAg,English_Language,بعد 5 سنين دراسة قواعد الانجليزي ..... هذا الملخص !,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugx7php70lcUpq8OhiJ4AaABAg.AZZkv6KzCkVAZvn14KztF1,Biology,احياء السادس الاعدادي|| الدرس الاول 2027 ,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgwBfuKr4DweS18HXtx4AaABAg.96mFFcfx8jm9EZuf9flziq,Mathematics,حقيقة الارض المسطحة │1│  اثبات شكل الارض  │ مثلثات اليونان,neutral,neutral,neutral,True,False,Question_Content,Answer_Help_Peer
+UgzV2yueyV65mrPnyCN4AaABAg,English_Language,"شرح Many , Much , little , a lot of , some في اللغه الانجليزيه : قواعد اللغة الانجليزية كاملة 10",positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgykXAMj8OZIIG3cQ-N4AaABAg,Islamic_Studies,التربية الإسلامية/ الرابع الإعدادي/الدرس الثاني/ الوحدة ١ /الحديث النبوي الشريف في صفات المؤمن,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxaxBX53LzdeQegiUN4AaABAg,Chemistry,أنشط عنصر علي سطح الكوكب,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgzZxi_QUOBbkmYJ9jV4AaABAg.AXigaP_uHGIAXivnnJmj4M,Biology,احياء الثالث متوسط 2026 | المراجعة المركزة | المحاضرة 1,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzQbRamT9SQ8d7MKdl4AaABAg,AI_General,أول درس لتعلم اللغة الإنجليزية 💥💥 أسهل طريقة لتعلم اللغة الإنجليزية⚡️⚡️,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugyfq7_liOA7RE_65QB4AaABAg,AI_General,هل انت شخص حقيقي على الإنترنت 🤯☠️!!؟ #شورت #شورتس #shorts #short #انترنت,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgzqL1eWIKFWSlfjd414AaABAg.AX_4rL8aFpqAXdOL83HgaY,Arabic_Grammar,قواعد اللغة العربية - اسلوب الاستفهام - المحاضرة الاولى 2027,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgwWlX9s_jO7zZm_oMt4AaABAg.AQT6_l7ACDRAQXBkBBhP6s,Chemistry,شرح نظري الباب الثاني بالكامل في محاضرة واحدة | كيمياء ثانوية عامة 2026 مع د/ عبدالله حبشي,negative,negative,negative,True,False,Off_Topic_Other,Personal_Experience
+UgxFDOnoPRwqAa54fUV4AaABAg.AXcwUlkZCtNAXf1Kt3tBQA,Arabic_Grammar,المراجعة المعمورية الشاملة لقواعد اللغة العربية - المنهج في محاضرة واحدة ..,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+UgxNEfQdk2pvKpqwmXN4AaABAg,Physics,حقيقة الارض المسطحة │2│ حقيقة دوران الارض │ القوى الوهمية,negative,negative,neutral,False,True,Off_Topic_Other,Off_Topic_Other
+UgzRUl4MQiAJ_CECMHh4AaABAg.A8gqx7IEsDiA9DisBPG-Yu,Chemistry,شرح الجدول الدوري و تصنيف العناصر - المحاضرة الاولي - الباب الثاني- م.خالد صقر 2024,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+UgzUSbyUKBFg_ZFhOul4AaABAg.AYONfuQ9Yq1Acv8c2YKjGJ,Chemistry,المراجعة المركزة || مراجعة الفصل الاول || بمحاضرة واحدة فقط,positive,neutral,positive,False,True,Religious_Social,Answer_Help_Peer
+Ugw9-bHU90cVcsQf-5l4AaABAg,Biology,باب الدعامة والحركة | الحركة كاملة في ساعتين ب احسن طريقة شرح ,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyJWq8pZIqi5dAY7JR4AaABAg,Arabic_Grammar,تعلم الفرنسية من الصفر للمبتدئين الدرس الثالث 3 - تركيب الجمل بإحترافية,positive,neutral,negative,False,True,Criticism_Suggestion,Criticism_Suggestion
+UgyKrU7IrPejoRUTU4V4AaABAg,Islamic_Studies,"(1) منهجي في تعليم التجويد للمبتدئين ((لخصته في ثلاث كلمات))  ""المُقدِمة""   الدرس الأول",negative,negative,neutral,False,True,Confusion_Difficulty,Religious_Social
+UgxDEhLVP9jzBDoZhV94AaABAg,AI_General,طريقة فورمات الالة حاسبه,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyU2MWZdEKUjOhYpJZ4AaABAg,Physics,ميكانيكا الكم│5│شكل الذرة الحقيقى│بنية الفراغ,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgzLPZ4-iXyxWB4WlhB4AaABAg,AI_General,هذه الطريقة تجعلك تتحدث الإنجليزية خلال أيام,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzHxlnR9lOZ8LBqm3Z4AaABAg,Computer_Science,كورس الأمن السيبراني من الصفر (الحلقة 1): سر مخفي وراء شاشة تسجيل الدخول!,positive,positive,positive,True,False,Personal_Experience,Personal_Experience
+UgwraU73OsplhpHG6-d4AaABAg,Computer_Science,كيف تتعلم البرمجة للمبتدئين ببساطة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwE_XDQ6PW_ih2s8uR4AaABAg,Computer_Science,تعلم البرمجة | شرح بايثون | مقدمة كاملة في البرمجة من الصفر - Programming Crash Course with Python,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgxrfoJsfhWN89fKQgV4AaABAg.AJVNFnIi61RAJVQQAZC4_y,Physics,جميع الخرائط المتوقعة في البكالوريا 2025 لكل الشعب 🔥🗺️ | ما تفوّتش هذا الفيديو 😎,negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgwJExPnGpSz4cDO88F4AaABAg,Arabic_Grammar,العربية: تخلص من مشكلة الإعراب نهائيًا 🔥!!(من الصفر),neutral,neutral,neutral,True,False,Religious_Social,Request_Resource
+UgyQhPJK2AwG0BcAqRd4AaABAg.AXo2HRR_EcsAXpSIFF2JsT,Arabic_Grammar,مراجعة ليلة الامتحان نحو تالته ثانوي ازهر ٢٠٢٦ علمي | مراجعة النحو كاملا | دكتور إبراهيم طناني,negative,negative,neutral,False,True,Personal_Experience,Answer_Help_Peer
+UgzvK9I3k457Jmaj1f14AaABAg.AABin4rzY98ASr5wdAMJlz,Islamic_Studies,تعلم التجويد في دقيقتين ( أحكام النون الساكنة والتنوين 01),negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxTEj133s4NQUFj6od4AaABAg,Arabic_Grammar,قواعد اللغة العربية ب 10 دقايق فقط || 2026,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgwESt0FzIYACT4WS7l4AaABAg.A9DNzfoBvR6AVQfsv5MCJR,English_Language,كيف ادرس امتحان انجليزي توجيهي وأنا ضعيف فيها وما عندي أساسيات (الوفاء في اللغة الإنجليزية),neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgwI_0IXtZPiwogJC4B4AaABAg.9my51Js17z9AGS6wJP9vXO,Chemistry,موازنة المعادلات الكيميائية علوم الصف الاول متوسط ص ٨٣ ، ست مريم,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgwtumQKuijn1HOykyt4AaABAg,Mathematics,ملخص قواعد تكامل,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgzKVkMURmrLABpK4vt4AaABAg,AI_General,المجاني الصيني وصل ياجماعة - مش مجرد أداة عروض هذا فصل كامل بالذكاء الاصطناعي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgydQSHQZ-_g5BndJ7x4AaABAg.9b0O9WLbo5R9b5raokdE0u,Mathematics,تبسيط العبارات الجذرية - رياضيات ثالث متوسط الفصل الثاني,negative,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+UgzXOsNhu7c45mwv7tR4AaABAg,Islamic_Studies,تعلم التجويد في دقيقتين ( أحكام النون الساكنة والتنوين 01),neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgyPt1f9Knk9s2u9YJN4AaABAg,Islamic_Studies,01 (منهج السالكين - الطهارة 1-5) لفضيلة الشيخ أ.د.عبدالسلام الشويعر,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgySB8xWukUUJURFujl4AaABAg,Chemistry,وزن المعادلات الكيميائية | تأسيس كيمياء,neutral,neutral,neutral,True,False,Off_Topic_Other,Question_Content
+UgxpE7lGmm0etnbgXJ94AaABAg,English_Language,أسرار تعلم اللغة الإنجليزية👌🏻الخطة الذهبية🏅لتعلم اللغة الإنجليزية07 عادات يومية و ستتكلم اللغة حتما💯,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxM0Vg5YtgFPy4FhsV4AaABAg,English_Language,تعلم المحادثة الإنجليزية في 10 دقائق فقط!,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwYe7M5ybIuVBu8I2d4AaABAg.AEj32EMO8XEAL0g-_xcVSq,Physics,المحاضـــــــــــرة الأولــــــــــى - الفــصـــــــل الأول للصف الثالث الثانوي - محمود مجدي🧐,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgzYapJdVJnEDJ50f8V4AaABAg,AI_General,كورس - مقدمه في الذكاء الاصطناعي -  الحلقه الاولي,positive,neutral,positive,False,True,Request_Resource,Request_Resource
+UgzI1ngn52biiRSqBQ14AaABAg.AYz33JIwB0FAZHgdQIHCp3,English_Language,(26)اسهل شرح لتكوين الجملة في اللغة الانجليزية /  تأسيس إنجليزي للمبتدئين,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgxpEnfrbRjjZkIlkLB4AaABAg.AXkaGUD3W_5AXkf4w2372O,Arabic_Grammar,مراجعة ليلة الامتحان نحو تالته ثانوي ازهر ٢٠٢٦ ادبي | مراجعة النحو كاملا | دكتور إبراهيم طناني,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxVg7ZqCX_nQdP60Z54AaABAg,Islamic_Studies,شرح الإدغام بغنة مع التطبيق العملي والتدريبات من دورة أحكام التجويد المتكاملة مع فارس عنتر,positive,positive,neutral,False,True,Gratitude_Praise,Request_Resource
+UgwqG5CGWJdGp9kULod4AaABAg,Biology,المحاضرة الأولى في التكاثر | شرح التكاثر اللاجنسي كامل | أحياء تالته ثانوي 2027,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgzJ1jqGJvyt0FMwMOt4AaABAg.A3jNr0SziBZA499Nfg8_F-,Physics,ثاني أشهر عالِم في العالَم | الدحيح,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+UgzCDorLnd1rXziPaZ54AaABAg,Islamic_Studies,فرض الفصل الأول في مادة التربية الإسلامية| السنة الأولى متوسط ✔️,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugw5QOc1-fIe6k8qyvR4AaABAg,AI_General,حمل واستخدم الذكاء الاصطناعي بدون انترنت 😍🔥,neutral,neutral,neutral,True,False,Question_Content,Religious_Social
+UgzWj3bqxDrGhb79AeN4AaABAg,Medicine,General anatomy - muscles chapter (muscular system) علم التشريح المحاضرة الخامسة العضلات,negative,neutral,negative,False,True,Request_Resource,Request_Resource
+UgwoFoGgMezhpgijLEt4AaABAg.AFz_EqStCNcAd1gITN2CgL,Physics,ثاني أشهر عالِم في العالَم | الدحيح,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgzHAxaym_FIbpiM6wp4AaABAg.Aaw4PFTCcHRAb0wgt4YXHE,Mathematics,المحاضرة التأسيسية في مادة الرياضيات | جميع مراحل الثانوية العامة 2026 | مستر محمد خالد البقري,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzfEyrVZDCrtZmHRgZ4AaABAg.9L3YbEC-Pgf9LT_dF8UVEl,Physics,الدرس 10 الفيزياء - قوانين نيوتن الجزء الاول,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugykfk9jBU3V5zccV6d4AaABAg.AaYs6PfrjBhAbIhnBsJYt5,Physics,شرح درس التيار الكهربي تالتة إعدادي 2027 | الدرس الاول الوحدة التانية المنهج الجديد | رودينا محمد,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgySwGQwxb_V69v5Lqx4AaABAg,Mathematics,مراجعة الوحدة الثانية جبر تالتة إعدادي 2027 | شرح وحل كامل مع مستر محمد هاني,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugxy7tm6DqcFeaBNuSx4AaABAg,Physics,فيزياء الخامس العلمي الفصل الاول | المتجهات | محاضرة رقم 1 منهج 2027,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgyPjLyt9ASLnycZaVB4AaABAg,Medicine,الدرس 3 تاريخ: مساعي الانفراج الدولي -التعايش السلمي- شرح مبسط وشامل بكالوريا 2026 جميع الشعب,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxZnJ90aYUXCa8LiG54AaABAg,Mathematics,إمتحان تجريبي رياضيات للإستعداد لجهوي 2026✅️المعادلات و المتراجحات-الاحصاء-الدوال التآلفية و الخطية ,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugzb0AHzG8t41YPah3l4AaABAg,Biology,الوراثة وتنوع الصفات 🔥 | علوم تالتة إعدادي 2027| شرح الدرس الاول الوحدة التالتة | أحمد هشام العرّاب,positive,positive,positive,True,False,Gratitude_Praise,Request_Resource
+UgyEH1kbiEaPXuKPdhx4AaABAg.APmb8jle-SkAU6MpppCQKp,Medicine,💉 ١٠ نصائح لطلاب الطب | تمنيت لو عرفتها في بداية دراستي في كلية الطب,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxAHoxQOPoU3xpmwex4AaABAg.ALAfe1VyFkrALBmFcbZzfy,Chemistry,محاضرة أساسيات الكيمياء دفعة ٢٠٢٦ | مستر خالد صقر,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzGQX_S4-RVRwZoz5V4AaABAg,Medicine,اول محاضرة في مادة علاج العصب  | Endodontic Diagnosis,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyXeHrGnuW9MvwkMVR4AaABAg,Islamic_Studies,شرح كامل أحكام النون الساكنة والتنوين (للمبتدئين والمتقدمين) وللمراجعة مع التدريبات  وتحفة الأطفال,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgzgPM94QHuv9ZExh1p4AaABAg,AI_General,الذكاء الاصطناعي | ١ | الشبكات العصبية و التعلم العميق| Linear & Logisitic Regression | Deep Learn,positive,negative,positive,False,True,Criticism_Suggestion,Gratitude_Praise
+UgzJ046f1L5Jrg8Sl-t4AaABAg,Physics,الدحيح | أعظم تجربة في الفيزياء,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy4YA_Odh0vZKcD7wt4AaABAg,Mathematics,مراجعة الوحدة الأولى جبر بالكامل 🔥 | رياضيات تالتة اعدادي الترم التاني 2026 | مستر محمد خالد البقري,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgyZCSLu2MMDrXj-vx94AaABAg,AI_General,ابدأ صح!! هذه أول خطوة لك لتعلم التحدث باللغه الانجليزيه للمبتدئين من الصفر (الدرس 39)#انجليزي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzHXf0mU0BKD27kO4l4AaABAg.APYwKBMELhRAPmXrFGYqhK,Mathematics,شلون ادرس الرياضيات #رياضيات,neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgwslveZXibWTjdB4B94AaABAg,Medicine,دورة تأهيلية فى علم التشريح : الفيديو الأول . د. سامح غازى,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzqRNVfZ7minFgruxZ4AaABAg,Biology,الاحياء - الفصل الاول (11) -دفعة 2027,negative,negative,negative,True,False,Personal_Experience,Confusion_Difficulty
+UgwaURaUz_-MtqiVtR54AaABAg,Mathematics,الحصة (1) - توجيهي 2010 - الاقترانات المتشعبة - الأستاذ محمد الجنايني - رياضيات 2010,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugwl4AxfQNCaK7qnXlt4AaABAg,Biology,كيفية حل مسائل الوراثة,neutral,neutral,neutral,True,False,Off_Topic_Other,Personal_Experience
+UgzHLqsGdgKoWM2VJZh4AaABAg,Computer_Science,المصدر الوحيد لتعلم البرمجة !,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+UgxkR91oJRyrPMfJpqF4AaABAg,Islamic_Studies,مراجعة التربيه الدينيه الإسلامية | الصف الثالث الثانوي | 2026 | مع.يوسف علي فاروق,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxYRQRlU_NnEWKF3Uh4AaABAg,Arabic_Grammar,مراجعة ليلة الامتحان بلاغه تالته ثانوي ازهر ٢٠٢٦ علمي | مراجعة البلاغه كاملة | دكتور إبراهيم طناني,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugx8A2MgXaSUTOH5MHd4AaABAg,Arabic_Grammar,النحو في ساعة | المراجعة النهائية الصف الثالث الاعدادي الترم التاني2026,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgyY1-SAd3oYEhugl2J4AaABAg,AI_General,المجاني الصيني وصل ياجماعة - مش مجرد أداة عروض هذا فصل كامل بالذكاء الاصطناعي,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgxaubaD85e-cbrZ5c14AaABAg,Chemistry,كيمياء الاول متوسط / الفصل الاول/ خواص المواد/ الدرس الاول/ ص 7-8-9-10 المنهج الدراسي الجديد #2026 ,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgyEHIGx9RSfW0hY92Z4AaABAg.910xgh264bz91j3-l74ZGd,Computer_Science,تعلم البرمجة بالطريقة الصحيحة – دليل من 5 خطوات للمبتدئين  (1.8M+ مشاهدة),neutral,neutral,neutral,True,False,Request_Resource,Off_Topic_Other
+UgxOLKRHV6uyxcOBLv54AaABAg.AbxAo-ZZv_uAc-PgOdnsIM,Chemistry,مراجعة الباب الأول كيمياء ٣ ثانوي (العناصر الإنتقالية ) 2027 | مستر خالد صقر,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugw7DOSUU9BFi6yNNzF4AaABAg.Aaz6R7LSQuQAazbZSVzDUG,Biology,المحاضرة (8)| الفصل الأول 2027,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwmfHsKfSEx-xd1lOB4AaABAg,Islamic_Studies,حروف إخفاء حرف النون .Quran Tajweed #اكسبلور #تعليم #educationaltravel #quranreading #quranrecitatio,negative,neutral,negative,False,True,Criticism_Suggestion,Criticism_Suggestion
+Ugw72vCytEPfAqOoORV4AaABAg,AI_General,تعلم الذكاء الاصطناعي و تعلم الالة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxVy9U-3jC-RsJRkh54AaABAg,Arabic_Grammar,مراجعة ليلة الامتحان في البلاغة ومفاتيح الحل للقسم العلمي| الشهادة الثانوية الأزهريّة| د. سعيد الفقي,negative,negative,negative,True,False,Criticism_Suggestion,Confusion_Difficulty
+Ugw4c5Oi-rHvrMNrQWp4AaABAg,Physics,التشابك الكمي، نظرية رفضها أينشتاين! | النيرد العربي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwKOdQuDRaGaa58Zu54AaABAg.A-lsYUXsMNWAO9g_sdD3IM,Biology,الدحيح | علم الوراثة,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugy764RD2ge7bhe_AcF4AaABAg,Physics,ميكانيكا الكم│1│الواقع الوهمى - كيف بدأ الكم ؟!,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgxHM4DoegoBd6rwSF94AaABAg.AMAv4S4JOcEAMPHUx12q5N,Mathematics,ملخص خوازيق الثانوية العامة!,positive,positive,positive,True,False,Personal_Experience,Personal_Experience
+UgxDITejAtqeJoCMsRd4AaABAg,Medicine,Blood Physiology -1 دكتور الشريف للدفعة ١٩٧ قصر العيني,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugzk3G5M5Ii3VI6mFoF4AaABAg.ALSTou-LBn0ALtSA6px_8i,Arabic_Grammar,المحاضرة التأسيسية في البلاغة | لطلاب أولى وتانية وتالتة ثانوي دفعة 2026 | الأستاذ رضا الفاروق,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxzTcgX2MMJaT1KZyh4AaABAg,Medicine,٤- ثورة الطب,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+UgyWJVT4cbOzM0ZBnbx4AaABAg.Abe_A6iWXuEAbf10iG7X_j,AI_General,200 جملة إنجليزية عن الروتين اليومي | تدريب بطيء على الاستماع والتحدث | Daily Routine,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugz-1Uc124x_7b150_p4AaABAg,Islamic_Studies,التربية الاسلامية - أساسيات أحكام التلاوة (النون الساكنة والتنوين),neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugwn8-FmXzvBNE37yfJ4AaABAg.AYK8eC40uM7AZKi7oFmpcU,AI_General,اعطيني 14 دقيقة.. و ساجعلك ذكي بشكل مرعب ( بالذكاء الاصطناعي),neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgxAh-dWsULp_JqxzZl4AaABAg,Arabic_Grammar,الممنوع من الصرف بطريقة سهلة جدا,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugy9ONGFPjLuVJa_tZZ4AaABAg.Ac8plmyPZqhAcrtc1m--QI,Medicine,١- لماذا اخترعت الطبيعة الذكر والأُنثى؟,negative,negative,negative,True,False,Criticism_Suggestion,Off_Topic_Other
+Ugw0SCC2c1nuvFFSGYh4AaABAg,Medicine,علم التشريح المحاضرة الاولى general anatomy(introduction)-anatomical terms,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzCWbh2fA7d8fvv0A14AaABAg,Computer_Science,مبادئ علوم الحاسبات للمبتدئين | Computer Science Basics For Beginners (Arabic),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzqP2RsYWloSba0TgZ4AaABAg,English_Language,كل قواعد الفصل الأول في ساعة ونص - الجزء الأول (توجيهي) - الأستاذ عرفات القزعة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwdiJJSyde_Jt186VJ4AaABAg.AaEVMuhMSwxAaFgzfKR9ns,Medicine,١- لماذا اخترعت الطبيعة الذكر والأُنثى؟,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgzLEeVSxYIOxAvrFTR4AaABAg,Biology,احياء الرابع علمي 2027 | الفصل الاول | المحاضرة 1,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgyNiJowYlepnrFhNrZ4AaABAg,AI_General,اعطيني 14 دقيقة.. و ساجعلك ذكي بشكل مرعب ( بالذكاء الاصطناعي),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugw43gyVjeiV-jQBY_x4AaABAg,Islamic_Studies,شرح الإدغام بغنة مع التطبيق العملي والتدريبات من دورة أحكام التجويد المتكاملة مع فارس عنتر,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwjR3LI5hY-qPkNwdh4AaABAg,Medicine,فيديو مجمع لكل اجزاء الدورة التأهيلية فى علم التشريح,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+Ugy3QfuPTPcAeIkyAjB4AaABAg,Islamic_Studies,حروف إخفاء حرف النون .Quran Tajweed #اكسبلور #تعليم #educationaltravel #quranreading #quranrecitatio,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugzf1_ndTo0rZ4QgGKZ4AaABAg,Mathematics,حقيقة الارض المسطحة │1│  اثبات شكل الارض  │ مثلثات اليونان,neutral,neutral,negative,False,True,Request_Resource,Criticism_Suggestion
+UgwIodAn8BoiHyNLE854AaABAg.AZkDADDxC4sAZkog7mZUAz,English_Language,الاستماع البطيء للإنجليزية | تدريب يومي  على الطلاقة | تقنية المحاكاة Shadowing ,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+Ugyb3DNyG267nvYYjMV4AaABAg,Medicine,مستحيل ماتفهم رسم القلب بعد هذه المحاضره,positive,positive,positive,True,False,Personal_Experience,Personal_Experience
+Ugxg5Lt1UaFxftyIUv54AaABAg,Chemistry,كيمياء | الفصل الاول | 2027 | محاضرة 2 | السادس العلمي,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+UgzHtBd1crDlssv11Hd4AaABAg.AYRaP-7hI0MAYRgT1k7k_T,Arabic_Grammar,البلاغة من واقع امتحانات الثانوية العامة | ليالي الامتحان - ثالثة ثانوي ٢٠٢٦ | مع أ. محمد صلاح,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+UgxQDIpyds5QKpB6ERB4AaABAg,English_Language,إزاي أتعلمت إنجليزي من الصفر؟!📚 مصادر مجانية بدون معلم,neutral,neutral,neutral,True,False,Answer_Help_Peer,Religious_Social
+UgymR98yBRttzsl6tU54AaABAg,Islamic_Studies,جميع دروس قواعد التجويد من الألف إلى الياء وبشرح مبسط,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgyK4KUrXqI2jGwG8mN4AaABAg,English_Language,أسرار تعلم اللغة الإنجليزية👌🏻الخطة الذهبية🏅لتعلم اللغة الإنجليزية07 عادات يومية و ستتكلم اللغة حتما💯,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+Ugx7aknfwTQIowOKqXh4AaABAg.AcvJ0DCRlbxAcvXpTRUEvZ,Mathematics,أولى متوسط أقوى مراجعة للاختبار والفرض الأول في مادة الرياضيات مقترح بقوة 20/20,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+UgxFM9dUNiGaTOXi7vR4AaABAg,Arabic_Grammar,الجولة الثانية من الضربة القاضية 2026 | مراجعة الجزء الثاني من النحو تالتة ثانوي مع جدو رضا الفاروق,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugzs4upt5KUvT-PcijZ4AaABAg,Biology,الفصل الاول | 2027 | الخلية |محاضرة ٢,neutral,neutral,neutral,True,False,Religious_Social,Request_Resource
+UgxWL1y4lbCyXmFd4CV4AaABAg,Mathematics,الحصة التمهيدية فراغية للصف الثالث الثانوي (عربي) 2027 | الملزمة والسبورة فالديسكربشن,neutral,neutral,neutral,True,False,Question_Content,Personal_Experience
+UgyBj3ks1F5PVAFpI114AaABAg,Biology,الحلقه الاولى |الوراثه| الفصل الخامس 2026,neutral,neutral,negative,False,True,Request_Resource,Request_Resource
+UgwJLdjAXOzlYhqYh4h4AaABAg,Medicine,anatomy Blood vessels (CVS system) - تشريح الاوعية الدموية للكليات الطبية,negative,neutral,negative,False,True,Request_Resource,Request_Resource
+UgzG8MvGPSQnV22zwYB4AaABAg,Medicine,ثالث حلقة من كورس أساسيات التشريح | Basic Anatomy | Type of bones,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugx4C3X-XNVZrgU5wQJ4AaABAg.AYS8XwX26dhAYSD44dLb8T,Arabic_Grammar,مراجعة ليلة الامتحان عربى تالتة ثانوي ٢٠٢٦ | مراجعة النحو بالكامل | مستر احمد بدوي ,negative,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+Ugz4iHDmGL6pupdHSgV4AaABAg,Computer_Science,تعلم بايثون في فيديو واحد  python (حصري) 6 ساعات بإتقان learn python in one video,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyJxzX_LSk4Yxo1mEN4AaABAg.9EMpCo4AMNF9EPUpfMbI35,Computer_Science,الخوارزميات 1 | قصة الخوارزمية الأم,positive,neutral,positive,False,True,Answer_Help_Peer,Gratitude_Praise
+Ugym04AATv7TxYDj8CZ4AaABAg.AMsF1lME1djAMsIqhWQLH3,Physics,عناصر الدائرة الكهربية البسيطة | فيزياء 3 ثانوي | محاضرة خاصة لجميع الطلاب مع أ/محمد عبد المعبود,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+UgwTnINMvw30u__70Y54AaABAg,Physics,محاضرة 1 | الفصل الأول – التيار الكهربي | فيزياء 3 ثانوي مع م. محمود صلاح,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+Ugx2mM-MqKVnUJSMrb94AaABAg,English_Language,الاستماع البطيء للإنجليزية | تدريب يومي  على الطلاقة | تقنية المحاكاة Shadowing ,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugz0vqKMMJ-Wx6NfaGN4AaABAg,AI_General,تعلم اللغة الإنجليزية من الصفر للمبتدئين الدرس الاول 1 - تركيب الجمل بإحترافية,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgyJiCFu_-Djm7KRDuZ4AaABAg.ACQYKaaU6XTADEKDSEYkRk,Arabic_Grammar,الممنوع من الصرف في اللغة العربية ✍️ - ذاكرلي عربي,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+Ugzt9K8VZN-e3t7BdaJ4AaABAg,Physics,فيزياء الاول متوسط الفصل الاول | خواص المادة | محاضرة رقم 2 منهج 2027,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzWuS5KWeh75M2AvyR4AaABAg,Islamic_Studies,"الإظهار الحلقي | 2 ""أحكام النون الساكنة والتنوين"" (سلسلة أحكام التلاوة والتجويد)",positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+Ugx4gyeeG7-F19HWLoZ4AaABAg,Islamic_Studies,01 (منهج السالكين - الطهارة 1-5) لفضيلة الشيخ أ.د.عبدالسلام الشويعر,neutral,neutral,neutral,True,False,Answer_Help_Peer,Religious_Social
+Ugw4E9pckN0M1jm7iT94AaABAg,Medicine,الدرس الأول جغرافيا  | إشكالية التقدم والتخلف | بكالوريا 2026 جميع الشعب | شرح مبسط ومفهوم 🔥,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyfNVCudCaSx2XyAX14AaABAg.9fYtViAHvlB9fZ7h7fAd0q,Computer_Science,احذر كورس CS50 هو ليس كورس تأسيسي,neutral,neutral,neutral,True,False,Answer_Help_Peer,Answer_Help_Peer
+UgyWmffqnZKe2zB9kIZ4AaABAg,Biology,المحاضرة الاولى | الدعامة في النبات | أحياء 2027 | عبدالرحمن الباز,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+Ugw-yrn9QuOTKidXUIR4AaABAg,Biology,الوراثة وتنوع الصفات | علوم الصف الثالث الإعدادي | 2027 مع مستر أحمد هشام (العرّاب),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugyl2XUPCRjPywdq7-l4AaABAg,Mathematics,كيف توجد الجذر التربيعي || خليليو,negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgxUOzzrDQKPPuXtDTF4AaABAg,Islamic_Studies,دورة أحكام التجويد المتكاملة وكتاب المرجع في التجويد مجانا,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyasUJDlACB29HwRyF4AaABAg,English_Language,a an the شرح ادوات التعريف في اللغة الانجليزية : شرح قاعدة a an the  الجزء الثاني ✅,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyEnPLkKGaCduoAUhR4AaABAg,Mathematics,"الحصة 1 من الدرس الأول ثالثة إعدادي🔥 : développement , factorisation et identités remarquables",positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzqxYr3fMmi_2skvY94AaABAg,Physics,ملخص الوحدة الاولى من الصفر الى الاحتراف | جميع الأسئلة للبكالوريا 2026,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgwbitC1DAKS5QyKM4t4AaABAg.A-rWSHBegO5AHrChu8_lhW,Mathematics,الهندسة الفراغية كاملة في ٣ ساعات ملخص جباااار 2024 - الصف الثالث الثانوي - أ / أسامة سعد الله,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgzoWfaRGI1tWdmnumV4AaABAg,Arabic_Grammar,كيف أتعلم الاعراب من الصفر حتى الاحتراف في ثلاث خطوات فقط,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzvZOveYYva3uN8CaF4AaABAg,Physics,الدحيح | أعظم تجربة في الفيزياء,positive,positive,positive,True,False,Gratitude_Praise,Answer_Help_Peer
+UgxR0zeQvwG1A2287lx4AaABAg,Physics,الانفجار العظيم | ٢ | الثواني الأولي في عمر الكون,neutral,neutral,neutral,True,False,Request_Resource,Off_Topic_Other
+Ugy4GHCapIEeImV14r94AaABAg,Mathematics,تمارين الأعداد الجذرية ( العمليات الأربع)  الثانية إعدادي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxqhoTwO8TiSUFnzOp4AaABAg.A5ww9KgX8BxA5xP87b-yiQ,Biology,٥- التكاثر (شرح + حل) 🌷| مراجعة ليالي الامتحان الجوهرية 2024 🎯🔥,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwI0-8Y1eH07EjtOUx4AaABAg,Mathematics,أولى متوسط أقوى مراجعة للاختبار والفرض الأول في مادة الرياضيات مقترح بقوة 20/20,positive,neutral,positive,False,True,Request_Resource,Request_Resource
+UgxZ9QbPqCq8yAnl_9R4AaABAg,English_Language,إزاي تتقن أزمنة الفعل في الإنجليزي - ج1,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgzUougcjFLxzK9dAtd4AaABAg.APelyqzO3g5APiFSMmnDk8,Physics,النفق الكمومي | ظاهرة غريبة تتحدى قوانين الفيزياء | باختصار,negative,negative,negative,True,False,Confusion_Difficulty,Criticism_Suggestion
+UgzILNGR27JYetbZ7qV4AaABAg,Biology,٧-أولى ثانوي - تركيب الخلية | الجدار - الغشاء -النواة ♥️✅,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgwdoC_pKUr7ixZWhht4AaABAg,Biology,الوراثة وتنوع الصفات | علوم الصف الثالث الإعدادي | 2027 مع مستر أحمد هشام (العرّاب),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzvHFcgtB54k53J8bZ4AaABAg,Arabic_Grammar,كيف أتعلم الاعراب من الصفر حتى الاحتراف في ثلاث خطوات فقط,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzW0Di_Px1vDEcjhPR4AaABAg,Computer_Science,تعلم بايثون من الصفر للمبتدئين:  الوظائف المتداخلة في بايثون,positive,positive,positive,True,False,Personal_Experience,Personal_Experience
+UgzN2p1AwTO8NX6nmpJ4AaABAg.AMNq9RDiyFqANBGLlnHm6H,Mathematics,اساسيات منهج الرياضيات || محاضرة 0 || رياضيات الثالث المتوسط 2026,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgyfTcwA0Zf11cgeOvx4AaABAg.AKfWRX0uUt8AKfXJuKJh7z,Medicine,أطلس تشريح مجاني 😮,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwXCYVEvie-p9ZDpBF4AaABAg,Chemistry,فهم المعادلات الكيميائيه بطريقة مبسطة وسهلة ٪100,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzFkPTo6j9ejEVDA614AaABAg.ALwUsyvKN9PALx5FjnxgbM,Chemistry,أفضل شرح كيمياء الباب الأول ثانوي عام 2026 | الجدول الدوري الحديث والعناصر الانتقالية د/عبدالله حبشي,negative,negative,positive,False,True,Criticism_Suggestion,Gratitude_Praise
+Ugwky6ojUbKt4uMQkz54AaABAg,AI_General,#01 [oop] - Review Function,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwOLBFL6MmwY_gXgyN4AaABAg,Arabic_Grammar,مراجعة ليلة الامتحان نحو تالته ثانوي ازهر ٢٠٢٦ علمي | مراجعة النحو كاملا | دكتور إبراهيم طناني,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxTiuAWOAdHabl0ufB4AaABAg,Medicine,مستحيل ماتفهم رسم القلب بعد هذه المحاضره,neutral,neutral,neutral,True,False,Request_Resource,Personal_Experience
+UgwVR7czmPsNksyWBHh4AaABAg.9xFHtgOVQgk9xxMMvNdoeB,Chemistry,الكيمياء مع الجرف حاجة تانية #طلاب_الثانوية_العامة #ثانوية_عامة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy07jKc2j3VIrHpY4R4AaABAg,Islamic_Studies,التربية الإسلامية/ الرابع الإعدادي/الدرس الثاني/ الوحدة ١ /الحديث النبوي الشريف في صفات المؤمن,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+Ugx7vEjvH-ux9xp0RZF4AaABAg,AI_General,نموذج نانو بنانا وكيفية استخدامه في قطاع التعليم لإنتاج الانفوجرافيك وملخصات المناهج وطرق التدريس,negative,negative,positive,False,True,Confusion_Difficulty,Gratitude_Praise
+UgxmcXUxs_WIhJ2bv_B4AaABAg,Computer_Science,Python لغة البايثون بالعربي للمبتدئين,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugzut9GOlEqPJoZt5Sd4AaABAg,Computer_Science,كورس cs50 بالعربي | افضل منهج برمجي في العالم,neutral,neutral,neutral,True,False,Request_Resource,Off_Topic_Other
+UgyecEtfnOTqVC-4ePF4AaABAg,English_Language,تعلم اللغة الإنجليزية في 365 يوم | الدرس الأول | التحيات - greetings ,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugysi5YOux4MDl79gpJ4AaABAg,Chemistry,الفصل الثاني درس 15  كيمياء السادس العلمي الأستاذ هاشم الغرباوي منهج 2026,negative,negative,neutral,False,True,Personal_Experience,Question_Content
+UgzHsw_IJe6PSuduDo94AaABAg,Islamic_Studies,أقوى شرح مكثف الوحدة الاولى كاملة (احفظها بسرعة) -  التربية الاسلامية  جيل 2009,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugxi9NV5rVvNSaI0mhl4AaABAg,Biology,الوراثة || الدرس الثاني 2026 ,negative,neutral,negative,False,True,Religious_Social,Confusion_Difficulty
+Ugzq9Okw19a76EL079N4AaABAg,Islamic_Studies,مختصر اصول الفقه  بأبسط طريقة -,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxP1opuf4lznzFasfJ4AaABAg.ASC6obRz3HwASFEwSMkeqk,Medicine, أقوى مراجعة للجغرافيا في فيديو واحد | بكالوريا 2026 جميع الشعب | كل ما تحتاجه في الاختبار 1,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgzQyBKxqZGIFi7fMOp4AaABAg,Arabic_Grammar,الممنوع من الصرف بطريقة سهلة جدا,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgyMjtvUdEiRSPA2sWh4AaABAg.8nX2Xlb0TFt8nnb62gZA1W,Mathematics,Calculus (01) - Intro | التفاضل و التكامل - مقدمة,positive,positive,positive,True,False,Gratitude_Praise,Off_Topic_Other
+UgzJIPJ1owRBBzevkWt4AaABAg.9zMh5B3by9RA0h9YBaZA9U,Mathematics,كيف توجد الجذر التربيعي || خليليو,negative,negative,neutral,False,True,Criticism_Suggestion,Answer_Help_Peer
+UgxVSFkr-bjsaRrVKr14AaABAg,Medicine,أول حلقة من كورس أساسيات التشريح | Basic Anatomy | Anatomical position and anatomical planes,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzkMSYFArEGJ3CG0TN4AaABAg,Mathematics,الثقوب السوداء | ١ | كيف تم اكتشافها | صدمة داخل المعادلة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugxw5XKKmV4fOZKM9il4AaABAg,Medicine,سابع حلقة من كورس أساسيات التشريح | Basic Anatomy | Cardiovascular system,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyQWpo43RT6Jq2I-9x4AaABAg,Biology,احياء الثالث متوسط 2027 | الفصل الاول بمحاضرة واحدة,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+Ugx0XGjrHK7s2H_eAfl4AaABAg,AI_General,المجاني الصيني وصل ياجماعة - مش مجرد أداة عروض هذا فصل كامل بالذكاء الاصطناعي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyZk_1-afAdjxZ2Z9Z4AaABAg,Computer_Science,كيف تتعلم لغة بايثون لغة المستقبل !! | دليل تعلم لغة بايثون للمبتدئين,negative,negative,neutral,False,True,Confusion_Difficulty,Question_Content
+Ugw2oOCp_4Q302VDKXp4AaABAg,Computer_Science,عيوب تعلم البرمجة من يوتيوب | متضيعش وقتك‼️,negative,negative,neutral,False,True,Criticism_Suggestion,Personal_Experience
+UgwKzaoR3zI35ZAWU9h4AaABAg,Islamic_Studies,شرح الإدغام بغنة مع التطبيق العملي والتدريبات من دورة أحكام التجويد المتكاملة مع فارس عنتر,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxaFsjgLPd2ZRXPRoF4AaABAg,Chemistry,موازنة المعادلات الكيميائية كيف توازن المعادلات الاستاذ كاظم سعيد الخزرجي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugxbm3q9TzegrteX3Ht4AaABAg.AIYWVbWA0w5AJJ1VQuJg5f,Computer_Science,ازاي بقيت مبرمج محترف من غير ما ادفع فلوس في كورسات؟ قصتي في تعلم البرمجة 🚀✅ #برمجة #شغل #تقنية,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+Ugx8DiCQMlWn2PljFbB4AaABAg,Islamic_Studies,شرح كتاب التجويد المصور || الحلقة ( 1 ) || مقدمة في علم التجويد || د. أيمن سويد,positive,positive,negative,False,True,Personal_Experience,Confusion_Difficulty
+Ugw_g5YKQjj9EMuh2f14AaABAg.ARqu-7Wc0bfARqxNi0sMM6,Chemistry,كتالوج العضوية | أقوى تأسيس ومقدمة في الكيمياء العضوية ثانوية عامة 2026 مع د/ عبدالله حبشي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyuoXvzfEdjDBnAa-14AaABAg,Islamic_Studies,ملاحظات مهمة لكل من أراد تعلم التجويد - د/ أيمن سويد,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgzlKxCQf-zWmINrNH54AaABAg,Physics,ميكانيكا الكم│1│الواقع الوهمى - كيف بدأ الكم ؟!,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzgXu0oTZNv4DYUYdR4AaABAg.AReWvCsSKTRARg6ECjrZ6-,English_Language,افضل استاذ إنجليزي؟؟📚 | توجيهي 2008/2009,positive,positive,positive,True,False,Personal_Experience,Gratitude_Praise
+UgzjzM8ahy71ZevQCRl4AaABAg.9TPdn3iV99M9TPhmicSecI,Arabic_Grammar,كيف تعرب 2 ـ تعلم الإعراب من البداية ـ سلسلة تعلم الإعراب 49,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyyYIzxQn4d6MhqeCN4AaABAg,AI_General,وظف جيشاً من الذكاء الاصطناعي مجانا! شرح N8N AI Agents,negative,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+UgxIdjc9suZFt3AIQyd4AaABAg,Arabic_Grammar,تعلم أهم مبادئ النحو والإعراب في ٢٠ دقيقة -  للمبتدئين - مداخل العلوم الإسلامية - محمد بن شمس الدين,negative,negative,negative,True,False,Criticism_Suggestion,Confusion_Difficulty
+UgxmU5za39H659NCP6x4AaABAg,Physics,خصائص الموائع فيزياء ثالث ثانوي 1445,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+UgxFNzxlUEjaoxJCIWZ4AaABAg,Arabic_Grammar,كورس الإعراب 2027 | سلسلة تعلم الإعراب من الصفر | بكالوريا وتاسع,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgzRin1bJEQpZIUTD254AaABAg.AWD5qpSW_EPAWDCf2EAbiT,Chemistry,الكيمياء العضوية - الفصل السابع - اساسيات 3,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgwUwxo86kGIgBXv4qt4AaABAg,Chemistry,المراجعة المركزة || مراجعة الفصل الاول || بمحاضرة واحدة فقط,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+Ugyfs55ivHXbqO6_Xj54AaABAg.AOP7SD-dLj7AOPuqaw7cAX,Physics,فيزياء الاول متوسط | الفصل الاول | منهج 2026 | المحاضرة 1 - الدرس الاول حالات المادة,negative,neutral,negative,False,True,Question_Content,Request_Resource
+UgxCPjcIJVDG1RSwwpx4AaABAg,Computer_Science,هل الافضل ان اتعلم c++ ام اتعلم cs50 | و هل cs50 هو منهج تأسيس ام ماذا؟ | اسئلة و اجابة,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgzAUgQ9XKjoaw8y_kd4AaABAg,Medicine,💉 ١٠ نصائح لطلاب الطب | تمنيت لو عرفتها في بداية دراستي في كلية الطب,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+Ugx-NrUvsR3hyxFL3yB4AaABAg,Mathematics,الثقوب السوداء | ١ | كيف تم اكتشافها | صدمة داخل المعادلة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzivVNoM_DKUZ5GHMF4AaABAg.AK9w2_C4VptAKA3WtoF4wh,Chemistry,امتحان صعب ولا سهل؟ | تحليل امتحان الكيمياء دفعة 2025 | مستر خالد صقر,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugzzxs-Lq7EDYLbi8O14AaABAg,Physics,جوجل أطلقت أداة مجانية خارقة تشرح الدروس بدل المُعلم - عظمة بجد ياناس,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugyac_0HvXLpsY0qNAl4AaABAg,English_Language,احفظ معايا أهم ٢٠٠ كلمة في الانجليزي في ٤٠ دقيقة,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwH-ki6McoC6BS_QX54AaABAg,Computer_Science,شرح الخوارزميات #1|Algorithms,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgwMTcbGpwHi7MT5nK54AaABAg.A3kVD-g84CLAE0Ks5N3_og,Physics,ملخص رائع لدرس المكثفة RC لوحدة الثالثة فيزياء (الكهرباء)| BAC2024🔥,neutral,neutral,neutral,True,False,Request_Resource,Question_Content
+UgyGaQnGO0zly8f2MsV4AaABAg,Computer_Science,كورس [week1 - 0] cs50 بالعربي |  تعلم لغة سي,positive,positive,neutral,False,True,Personal_Experience,Off_Topic_Other
+UgxPKpigPQrA73dPcox4AaABAg,English_Language,2009 متقدم - مراجعة الوحدة الرابعة / الجزء 1 - انجليزي د. خالد الدعجة,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugy4ioHyQ8j-MSIYlVt4AaABAg.9ueRkb97giQ9ueS3hAlBhK,Computer_Science,كم من الوقت تحتاج لتعلم البرمجة,negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgyW3B8C9G_xcO4UcOZ4AaABAg,Mathematics,أخطبوط عكاشة 🐙 | الموضوع الأول 🥇التاريخ والجغرافيا للبكالوريا,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugxmia0jISxsis8xxD54AaABAg.AYUmgD9I6E0AYYGhGSY90j,Arabic_Grammar,مراجعة منهج العربي تالتة ثانوي 2026 | المنهج كامل في فيديو واحد 🔥 | النحو والبلاغة والأدب والقراءة,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+Ugz1IKH2DY7Jd-P3SZh4AaABAg,Islamic_Studies,فرض الفصل الأول في التربية الإسلامية السنة الأولى متوسط,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+Ugy59TtaEgPxFl6Gl7h4AaABAg,Arabic_Grammar,خطوات الإعراب السحرية - عوّد نفسك عليها,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugx8OED5trVre2Z2Cvd4AaABAg,Chemistry,فهم المعادلات الكيميائيه بطريقة مبسطة وسهلة ٪100,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwNV-wMJFA0eCgZh2x4AaABAg,Medicine,General anatomy-Bones chapter (skeletal system ) محاضرة تشريح العظام لكل الكليات الطبية,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgxfTZl7fJ-jPwcpq2d4AaABAg,Mathematics,رياضيات أولي ثانوي بكالوريا 2027 الدرس الأول مقدمة عن الأعداد المركبة المنهج الجديد ll الحصة الاولي,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+Ugz5ihBjqLoWkaQKbnh4AaABAg,Islamic_Studies,مفاجأة أحكام التجويد في فيديو واحد بطريقة مبسطة في أقل من نصف ساعة وتحدي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgweAoo5mV0-FHyeOER4AaABAg.AXdke6oRo2fAXe15rN0CCi,Mathematics,مراجعة ليلة الامتحان جبر وإحصاء ثالثة اعدادي لايف لن يخرج عنها الامتحان ترم ثاني✅ ,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+UgyHuYOWwSWem3B5vnx4AaABAg.AD8RMIWy-EGADPHbsqxmG_,Arabic_Grammar,كورس تأسيس النحو والاعراب من الصفر في فيديو واحد - النحو من البداية ( بطريقة سهلة وبسيطة ),negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxYOxEfoNRYw4K6rXB4AaABAg.AVVaYp9BUW5AVVakLDso50,English_Language,كيف ادرس الانجليزي؟!! #tawjihi #اوائل_الثانوية_العامة ,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+UgzPXsj6EWBgB1B6gnR4AaABAg.AYwCU9RuYlJAYwCq3jACZP,Physics,أقوى مراجعة فيزياء تالتة ثانوي 2026 | شرح + حل الفيزياء الحديثة كاملة في فيديو واحد 🔥,neutral,neutral,neutral,True,False,Personal_Experience,Personal_Experience
+UgzS2x2s2aABN61VN214AaABAg,AI_General,من صفر لاحتراف الذكاء الاصطناعي 🤖🔥 | خطة كاملة بـ 30 دقيقة يوميًا,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugx2YaUg7UkgAlVLQu94AaABAg.Aa-dgEWa4_AAa30UVs7ono,AI_General,اختبر لغتك الإنجليزية بـ 100 كلمة |هل تستطيع معرفة 100 كلمة من اللغة الانجليزية | تحدي لغة انجليزية,negative,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+UgwZP_nJBbwlCiE-XF94AaABAg,Computer_Science,تعلم بايثون من الهاتف وفي ساعة واحدة فقط !!,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+Ugz6ljiF4XcQ5JzgSsl4AaABAg.ASUpemzT3WaASb-dYkD8qx,Mathematics,حل معادلتين من الدرجة الاولى في متغيرين جبريا الدرس الاول جبر للصف الثالث الاعدادي الترم الثاني حصة1,negative,negative,neutral,False,True,Off_Topic_Other,Off_Topic_Other
+UgyduyEbKPZ9WejsdKl4AaABAg,Biology,الاحياء - الفصل الاول (11) -دفعة 2027,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgxSLBlOe95n7GLyrs94AaABAg,Medicine,كيف تعمل الرئتان في عملية التنفس؟ شرح فسيولوجي التنفس - عبد الله رضا MD | Rocademia روكاديميا,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgyynNKqE0s9i0IHMGJ4AaABAg,Mathematics,تمارين الأعداد الجذرية ( العمليات الأربع)  الثانية إعدادي,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzLIqwgaMAUzMYspad4AaABAg,AI_General,اصنع مذكراتك وملزماتك وابدأ البيع فورًا بدون خبرة (بالذكاء الاصطناعي مجانًا!) 🤯🔥,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxeLAN0PrboMwV3PJB4AaABAg,AI_General,حوّل دروسك إلى إنفوجرافيك مكتوب باليد بالذكاء الاصطناعي | مجانًا 100%,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyDhvvjN8WTaSdJi214AaABAg,Arabic_Grammar,اساسيات قواعد اللغة العربية - المحاضرة الاولى 2027,positive,neutral,positive,False,True,Personal_Experience,Personal_Experience
+UgxVHORYKcuO6O1oVyp4AaABAg.AUf84sah3qPAUfc6amdPlH,Physics,أقوى ملخص للفصل الثاني | تالتة ثانوي فيزياء | الحكاية الثانية | دفعة 2026 | مستر محمود مجدي 💪❤️,negative,negative,neutral,False,True,Off_Topic_Other,Off_Topic_Other
+UgyLSNNOsr8VXmZJp_d4AaABAg,Physics,فيزياء الرابع العلمي الفصل الاول |معلمات رئيسية في مادة الفيزياء| محاضرة رقم 1 منهج 2027 ,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgyeRli4KEBKlCJc_sZ4AaABAg,AI_General,كورس كامل : تعليم الذكاء الاصطناعي للبالغين - قوة الذكاء الاصطناعي,negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+Ugxd8L-w5PBBCCJJNop4AaABAg.A5L9BX6an1AA5zCZjyItio,English_Language,كورس تعلم اللغة الانجليزية للمبتدئين مع نتالي - أساسيات - 1,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+Ugwvd_Zu3l4UH4BFt0B4AaABAg,Computer_Science,ماهي المتغيرات في البرمجة : variables : تعلم البرمجة للمبتدئين  : ٨,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgzT8_ulk1l_z4SL7ax4AaABAg,Computer_Science,كورس css كامل في فيديو واحد | احترف و تعلم كل شئ عن css,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgyCjjZBKtwdJlGcDqR4AaABAg,Biology,مراجعة التكاثر كاملة 🌱 | الخمس دروس في فيديو واحد | أحياء تالتة ثانوي عام وأزهر | د. محمد أيمن,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwkBX4ZaMV7gGaD9fB4AaABAg.AbQZ1OBPdYvAd1pHvbwkBy,Biology,المحاضرة (1) | الفصل الثاني 2027.,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugx75yLcmPWdX8TNJ7F4AaABAg.AY1woliIenoAY1yjJeLm1t,Arabic_Grammar,قواعد العربي بمحاضرة واحدة 4 ساعات فقط | سادس إعدادي | المراجعة التهكيرية,negative,negative,negative,True,False,Personal_Experience,Confusion_Difficulty
+UgyVqNVhQKLdnJq3DNN4AaABAg.9qaIjUWqvCN9qbnndsRe7L,Chemistry,شرح منهج الكيمياء ثانوية عامة بطريقة شارع العلوم,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugx7cG8lOD61VZJMP414AaABAg,Computer_Science,تعلم البرمجة من الصفر - الدرس 1 -  إعداد واجهة العمل,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgyluOo-1ZxP8Mg_6uR4AaABAg,Islamic_Studies,شرح كامل أحكام النون الساكنة والتنوين (للمبتدئين والمتقدمين) وللمراجعة مع التدريبات  وتحفة الأطفال,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgxXsB6mAnLrEY2WVAV4AaABAg,AI_General,اشياء قتلتها قوقل #2 - جهاز يحول اي تلفزيون الى تلفزيون ذكي🤯🌠! #جوجل #شورت #شورتس #shorts #short,neutral,neutral,neutral,True,False,Off_Topic_Other,Off_Topic_Other
+UgzED4j3z355gDMRgqB4AaABAg,Computer_Science,تعلم بايثون من الصفر الى الاحتراف  : كورس بايثون كامل للمبتدئين مجانا: ١,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugze4xLgSbR1b7vXsC14AaABAg,Islamic_Studies,شروط الصلاة🌹أركان الصلاة🌹واجبات الصلاة🌹مبطلات الصلاة🌴إدعمنا بالإشتراك,neutral,neutral,neutral,True,False,Answer_Help_Peer,Off_Topic_Other
+UgyqJhGbkb_FkyGlfhd4AaABAg,Physics,الدرس الاول فيزياء تالته ثانوي 2027 | شرح وحل التيار الكهربي وشده التيار وفرق الجهد والمقاومه,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgwhHR5VrGI1OSO-OhN4AaABAg.APeBkDga38hAPiSvU1bKQx,Chemistry," 1- هل الحياة ""صُدفة كيميائية""؟",negative,negative,neutral,False,True,Criticism_Suggestion,Off_Topic_Other
+UgzgE2uWMjZtiHVlaNF4AaABAg.ACgOBQeM1O-ADCUHgPE08c,Computer_Science,يعني ايه برمجة ولغة برمجة وكود ؟,neutral,neutral,neutral,True,False,Religious_Social,Off_Topic_Other
+UgxR59_xZyIdqbDKATN4AaABAg,Chemistry,الكيمياء العضوية كاملة في ساعة واحدة | مراجعة ليلة الامتحان كيمياء تالتة ثانوي 2026 أ/ حسام إبراهيم,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgwOW0QQYXkoul2kGMx4AaABAg,Chemistry,🔥 الحرب الباردة في فيديو واحد 🌍 | بروز الصراع وتشكل العالم | بكالوريا 2027,neutral,neutral,neutral,True,False,Criticism_Suggestion,Off_Topic_Other
+Ugy5o7k7uFCTBYl1_IJ4AaABAg,Arabic_Grammar,الممنوع من الصرف بطريقة سهلة جدا,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgzEv0YvDx37jeaiVvt4AaABAg,Islamic_Studies,شرح احكام التجويد لجميع الصفوف... أ.محمد ميرة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwExFIGq-qGYIh_72V4AaABAg,Biology,المراجعة الشاملة | الفصل الاول | 1,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugzqt_uI-c-oYC9tmoh4AaABAg.9U02uC2_nAW9UAE6-bRaCU,Arabic_Grammar,دورة تأسيس النحو من الصفر | محمد صلاح,positive,negative,neutral,False,True,Confusion_Difficulty,Off_Topic_Other
+Ugxcsl-vO5iJtIpNyr14AaABAg.AGAHwGeFGdsAKL8wukWx-X,Physics,ميكانيكا الكم | كابوس اينشتاين | باختصار,neutral,neutral,neutral,True,False,Question_Content,Off_Topic_Other
+Ugz2HEm1iY1JqOBIGVd4AaABAg.A0D-0yOISkyA17wTTdOyMl,Computer_Science,تعلم البرمجة بالطريقة الصحيحة – دليل من 5 خطوات للمبتدئين  (1.8M+ مشاهدة),neutral,neutral,neutral,True,False,Question_Content,Request_Resource
+Ugxh7Xm3sen7XPJd9j14AaABAg.A_w8BiHBRXBA_xyQj12zV1,Medicine,١- لماذا اخترعت الطبيعة الذكر والأُنثى؟,negative,negative,negative,True,False,Criticism_Suggestion,Criticism_Suggestion
+UgzPLmB2hC4YXuLgRS14AaABAg.AXiFx3wZW4RAXiGJqTR_rj,Medicine,Homeostasis Physiology 1مقدمه الفسيولوجي المحاضره الاولى ,positive,neutral,positive,False,True,Religious_Social,Gratitude_Praise
+Ugyt3uQXT6nGBXfb6Ip4AaABAg,Arabic_Grammar,اساسيات قواعد اللغة العربية - المحاضرة الاولى 2027,negative,negative,neutral,False,True,Confusion_Difficulty,Religious_Social
+UgxfEKA30HdCEARBnvp4AaABAg,Biology,احياء الثالث متوسط 2027 | الفصل الاول | المحاضرة 1,neutral,neutral,neutral,True,False,Request_Resource,Request_Resource
+UgyqmpNQZCzVniU9xpZ4AaABAg.A8c5jhJOa7TA9QHh7JrqQd,Medicine,المصطلحات الطبية | المحاضرة الاولى | Terminology - Prefixes | د محمد ضياء,negative,negative,neutral,False,True,Confusion_Difficulty,Personal_Experience
+UgzgBI0dXEn279-y3B94AaABAg,English_Language,شرح جميع الازمنة بلوح واحد - اللوح الاسطوري ♥️,neutral,neutral,neutral,True,False,Personal_Experience,Off_Topic_Other
+UgymtWoMX1hfKRQN8GJ4AaABAg,Arabic_Grammar,كيف تعرب 2 ـ تعلم الإعراب من البداية ـ سلسلة تعلم الإعراب 49,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwhfrsC6QXkube439t4AaABAg,Mathematics,مراجعة ليلة الامتحان هندسة ثالثة اعدادي لايف🚨لن يخرج عنها الامتحان ترم ثاني✅ ,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxlATeyv4xrWMV-0T94AaABAg,Physics,فيزياء الخامس العلمي الفصل الاول | المتجهات | محاضرة رقم 1 منهج 2027,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxUeslOGcXQf1gIXCh4AaABAg,English_Language,بودكاست تعلم الإنجليزية للمبتدئين 🎧 | يوم عادي في حياتي – الحلقة 1,positive,positive,positive,True,False,Gratitude_Praise,Personal_Experience
+UgwvCdN9dacSs8YByT94AaABAg.AW3cGt0oRznAWU24gdtLvJ,Chemistry,الحصة الأولى من المكثف | وحدة الكيمياء العضوية كاملة | الأستاذ بشار العتوم  - الوحدة 4 (علمي 2007),positive,positive,positive,True,False,Gratitude_Praise,Answer_Help_Peer
+UgzmgDi3eCBZhHroJHF4AaABAg,Arabic_Grammar,تعلم الإعراب بسهولة,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgzZhnFtLMF1W3fYw9N4AaABAg.9xfQ01rDsl9A2CQXqRNlqm,Medicine,لهذا السبب تصاب أدمغتنا بالعطل - الدكتور أمين | طبيب أعصاب أمريكي,neutral,neutral,neutral,True,False,Answer_Help_Peer,Question_Content
+Ugxrhu7bZO5v0YTMadt4AaABAg,AI_General,الفيزياء الكهربية | ٢ | صراع جلفانى و فولتا | الخلية الجلفانية | بطارية فولتا  | الاكسدة والاختزال,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgzDm7pHNdOqL-I0Q4Z4AaABAg,Computer_Science,كيف تصنع أول موقع لك اليوم 💻! | Html & CSS,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgzvhhbIZohp_Xfn2hR4AaABAg,Chemistry,شرح عالمى للدرس الأول العناصر الإنتقالية بالنظام الحديث لطلاب 3 ثانوى 2025 | مع مستر عبدالجواد 🔥,negative,negative,negative,True,False,Personal_Experience,Confusion_Difficulty
+Ugy9S-c20LZ7Knp63TJ4AaABAg,Medicine,أول حلقة من كورس أساسيات التشريح | Basic Anatomy | Anatomical position and anatomical planes,neutral,neutral,neutral,True,False,Personal_Experience,Religious_Social
+UgxcSraxxi-uJ_2bD754AaABAg.9xJjCrraTr6A7z8OAzo1MY,Computer_Science,انشاء برنامج توليد صور بالذكاء الاصطناعي بال html - css - javascript,negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgyA4g1TbLan3TJAAX94AaABAg,Islamic_Studies,أ. سمير الخصيبي | التربية الإسلامية للصف 10,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwCyg-vmfWX9IStJ254AaABAg.9r873ymZ-tx9r8RmXB7ttl,Islamic_Studies,تعلم قراءة سورة النبأ مع شرح أحكام التجويد,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgwF5snMZ8WFAVJI_ph4AaABAg.9HmOt04annj9URvfMip84p,Arabic_Grammar,كيف تعرب ؟ تعلم الإعراب فى اللغة العربية - طريقة الإعراب الصحيحة,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugy3GaRkRja5-GOZ6EN4AaABAg,English_Language,التوجيهي \ شرح قواعد الوحدة السابعة (7) لكتاب اللغة الانجليزية للمنهاج الفلسطيني بشكل مفصل مع تمارين,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugw9usGMlx62D0V-V3F4AaABAg,Biology,المحاضرة الأولى: أساسيات البيولوجيا 👨‍🔬 | كورس التأسيس في الأحياء دفعة ثانوية 2027 ❤️,neutral,neutral,neutral,True,False,Religious_Social,Question_Content
+UgzJaH2OVffit4E7lf94AaABAg.AOm7hjAGTiPAP3EgwUNfqX,Physics,محاضرة 1 | الفصل الأول – التيار الكهربي | فيزياء 3 ثانوي مع م. محمود صلاح,neutral,negative,positive,False,True,Confusion_Difficulty,Gratitude_Praise
+Ugw87mVgFhKA65oJx0Z4AaABAg.9bwD97KYX6a9qGnGFu6l7l,Mathematics,كيف نحسب الجذر التربيعي والجذر التكعيبي؟,positive,positive,positive,True,False,Personal_Experience,Personal_Experience
+UgzxAM7i70wgdCRoR-x4AaABAg,Islamic_Studies,دروس الفقه/الدرس الأول,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgwRCrgvAgszeCwjlC54AaABAg,Biology,الفصل الأول للي مجاش من الأول | شرح فصل الدعامة و الحركة كاملا في محاضرة واحده | أحياء ٢٠٢٧,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+Ugz00t8SXezLuP_SfDl4AaABAg,Mathematics,شرح درس الدوائر الكهربية | علوم تالته اعدادى ترم اول منهج جديد 2027 | رودينا محمد,positive,positive,negative,False,True,Gratitude_Praise,Confusion_Difficulty
+UgwGnn1orzDrEWiZdnx4AaABAg,Computer_Science,تعلم البرمجة من الصفر - الدرس 1 -  إعداد واجهة العمل,positive,positive,positive,True,False,Gratitude_Praise,Personal_Experience
+UgwZgCfRf09vHjmkKax4AaABAg,Mathematics,الإطار المرجعي لجميع مواد الجهوي للثالثة اعدادي _ غروبات التسريبات واتساب _ جهاز مكافحة الشغب ✅️,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugz_AsZE1Zmzu7AS9pJ4AaABAg.AZ5AyK-xe0lAZ6cP4Q5TYo,Biology,لو لسه تايه إنك تلم الأحياء في ليالي الامتحان، الفيديو دا ليك!✅🤓,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+Ugxb1pibfHv8KPZGfwp4AaABAg,AI_General,5 أسرار خطيرة في Gemini Canvas ستوفر عليك ساعات من العمل!,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgyfZ5T00Mjdzd3BDQJ4AaABAg,Arabic_Grammar,مشوني من شغلي في مييتنج نص ساعة… ومش زعلان!,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgybVEqMpmXg-Z7jfRt4AaABAg,Medicine,الرسالة الأولى: تأملات في الطبيعة البشرية,positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxTS_5bnpshb89_YXt4AaABAg,Mathematics,المتغيرات والعبارات الجبرية (للصف الأول متوسط الفصل الدراسي الأول ),positive,positive,positive,True,False,Gratitude_Praise,Gratitude_Praise
+UgxiApSHyy0O2xDJbF94AaABAg,Biology,علم الوراثة || تدمير التهجين الثنائي 2026,neutral,neutral,neutral,True,False,Religious_Social,Personal_Experience
+Ugw0SujuVYFblbf6kVN4AaABAg.AZkFkc8ciAuAZsnZ2z6ykd,Chemistry,المحاضرة التأسيسية في الكيمياء للصفوف الإعدادية والثانوية و ٣ ثانوي 2027 | مستر خالد صقر,neutral,neutral,neutral,True,False,Religious_Social,Religious_Social
+UgxsFiTUPJ2Ose2o3cJ4AaABAg,Islamic_Studies,تعلم التجويد في دقيقتين ( حكم القلقلة ),negative,negative,negative,True,False,Confusion_Difficulty,Confusion_Difficulty
+UgwvMdvBiuNlLT3ayWx4AaABAg,AI_General,الذكاء الاصطناعي | ١ | الشبكات العصبية و التعلم العميق| Linear & Logisitic Regression | Deep Learn,negative,negative,negative,True,False,Confusion_Difficulty,Request_Resource
+Ugz80bowf11IASjO0kF4AaABAg,Medicine,الدرس الاول فسيولوجى physiology - مدرسة التمريض بعد الاعداديه ,negative,neutral,negative,False,True,Request_Resource,Request_Resource
+UgzK2wMeL-mG7v0wTQB4AaABAg,Chemistry,كيمياء | الفصل الاول | 2027 | محاضرة 3 | السادس العلمي,positive,neutral,negative,False,True,Request_Resource,Criticism_Suggestion
+Ugws4mIhCx35GVbK1Y54AaABAg,Arabic_Grammar,#اللغة_العربية #اكسبلور #النحو #لايك #تعلم #education,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other
+Ugx5-DRP_8T-lUagTOF4AaABAg,Physics,الفيديو اللي هيخليك تفهم ليه ميكانيكا الكم مجننه الفيزيائيين على مر العصور,neutral,neutral,neutral,True,False,Question_Content,Question_Content
+UgzaAJSSc1i9YvYsax14AaABAg,Medicine,دورة تأهيلية فى علم التشريح : الفيديو الأول . د. سامح غازى,positive,positive,neutral,False,True,Gratitude_Praise,Off_Topic_Other

@@ -1,0 +1,170 @@
+{
+ "results": [
+  {
+   "model": "UBC-NLP/MARBERTv2",
+   "seed": 13,
+   "acc": 0.83,
+   "macro_f1": 0.8130810930412656,
+   "macro_f1_agreed376": 0.8261542493660307,
+   "f1_per_class": [
+    0.7246,
+    0.8346,
+    0.88
+   ],
+   "log": [
+    {
+     "epoch": 1,
+     "val_macro_f1": 0.7598,
+     "sec": 19.2
+    },
+    {
+     "epoch": 2,
+     "val_macro_f1": 0.8254,
+     "sec": 13.7
+    },
+    {
+     "epoch": 3,
+     "val_macro_f1": 0.8609,
+     "sec": 15.2
+    },
+    {
+     "epoch": 4,
+     "val_macro_f1": 0.8657,
+     "sec": 13.9
+    },
+    {
+     "epoch": 5,
+     "val_macro_f1": 0.8655,
+     "sec": 14.1
+    }
+   ]
+  },
+  {
+   "model": "UBC-NLP/MARBERTv2",
+   "seed": 42,
+   "acc": 0.832,
+   "macro_f1": 0.8251761682815767,
+   "macro_f1_agreed376": 0.8560254007581052,
+   "f1_per_class": [
+    0.7792,
+    0.8346,
+    0.8617
+   ],
+   "log": [
+    {
+     "epoch": 1,
+     "val_macro_f1": 0.8132,
+     "sec": 14.2
+    },
+    {
+     "epoch": 2,
+     "val_macro_f1": 0.7982,
+     "sec": 14.2
+    },
+    {
+     "epoch": 3,
+     "val_macro_f1": 0.8291,
+     "sec": 14.3
+    },
+    {
+     "epoch": 4,
+     "val_macro_f1": 0.8172,
+     "sec": 14.4
+    },
+    {
+     "epoch": 5,
+     "val_macro_f1": 0.8139,
+     "sec": 14.5
+    }
+   ]
+  },
+  {
+   "model": "UBC-NLP/MARBERTv2",
+   "seed": 2026,
+   "acc": 0.838,
+   "macro_f1": 0.826660543456466,
+   "macro_f1_agreed376": 0.8352648843194198,
+   "f1_per_class": [
+    0.767,
+    0.8421,
+    0.8709
+   ],
+   "log": [
+    {
+     "epoch": 1,
+     "val_macro_f1": 0.6802,
+     "sec": 14.5
+    },
+    {
+     "epoch": 2,
+     "val_macro_f1": 0.7885,
+     "sec": 14.6
+    },
+    {
+     "epoch": 3,
+     "val_macro_f1": 0.8397,
+     "sec": 14.7
+    },
+    {
+     "epoch": 4,
+     "val_macro_f1": 0.8495,
+     "sec": 14.8
+    },
+    {
+     "epoch": 5,
+     "val_macro_f1": 0.8576,
+     "sec": 14.8
+    }
+   ]
+  },
+  {
+   "model": "UBC-NLP/MARBERTv2",
+   "seed": "ensemble",
+   "acc": 0.84,
+   "macro_f1": 0.8274753869472735,
+   "macro_f1_agreed376": 0.8446673430296956,
+   "f1_per_class": [
+    0.757,
+    0.8405,
+    0.8849
+   ],
+   "confusion": [
+    [
+     81,
+     19,
+     12
+    ],
+    [
+     16,
+     166,
+     9
+    ],
+    [
+     5,
+     19,
+     173
+    ]
+   ]
+  }
+ ],
+ "env": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.27.1",
+  "gpu": "Tesla T4",
+  "settings": {
+   "MAX_LEN": 128,
+   "EPOCHS": 5,
+   "LR": 2e-05,
+   "BS": 32,
+   "WARMUP": 0.1,
+   "SEEDS": [
+    13,
+    42,
+    2026
+   ],
+   "MODELS": [
+    "UBC-NLP/MARBERTv2"
+   ]
+  }
+ }
+}

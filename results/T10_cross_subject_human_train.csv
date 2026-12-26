@@ -1,0 +1,11 @@
+held_out_subject,n_test,n_train_unseen,Logistic Regression unseen,Logistic Regression seen,Linear SVM unseen,Linear SVM seen
+AI_General,51,2059,0.802,0.789,0.773,0.771
+Arabic_Grammar,51,2051,0.671,0.656,0.64,0.624
+Biology,49,2057,0.62,0.63,0.624,0.63
+Chemistry,49,2051,0.627,0.701,0.649,0.686
+Computer_Science,50,2054,0.704,0.68,0.704,0.691
+English_Language,49,2056,0.573,0.596,0.626,0.575
+Islamic_Studies,49,2049,0.827,0.727,0.819,0.72
+Mathematics,50,2058,0.656,0.708,0.646,0.721
+Medicine,51,2047,0.797,0.783,0.784,0.768
+Physics,51,2056,0.749,0.73,0.756,0.765

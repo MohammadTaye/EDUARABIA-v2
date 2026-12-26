@@ -1,0 +1,11 @@
+subject,n,MARBERTv2,LR
+AI_General,51.0,0.849,0.789
+Arabic_Grammar,51.0,0.831,0.656
+Biology,49.0,0.83,0.63
+Chemistry,49.0,0.743,0.701
+Computer_Science,50.0,0.803,0.68
+English_Language,49.0,0.817,0.596
+Islamic_Studies,49.0,0.92,0.727
+Mathematics,50.0,0.739,0.708
+Medicine,51.0,0.873,0.783
+Physics,51.0,0.835,0.73

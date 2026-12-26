@@ -1,0 +1,19 @@
+setting,n_train,model,macro_f1
+"Human labels, 2,282",2282,Logistic Regression,0.707
+"Human labels, 2,282",2282,Linear SVM,0.703
+"Human labels, 2,282",2282,Complement NB,0.67
+"AI-assisted V2 labels, same 2,282",2282,Logistic Regression,0.628
+"AI-assisted V2 labels, same 2,282",2282,Linear SVM,0.636
+"AI-assisted V2 labels, same 2,282",2282,Complement NB,0.628
+"First-pass labels, same 2,282",2282,Logistic Regression,0.615
+"First-pass labels, same 2,282",2282,Linear SVM,0.617
+"First-pass labels, same 2,282",2282,Complement NB,0.616
+"Human, annotator A/C only (1,666)",1666,Logistic Regression,0.707
+"Human, annotator A/C only (1,666)",1666,Linear SVM,0.703
+"Human, annotator A/C only (1,666)",1666,Complement NB,0.674
+"Human, batch B agreed only (616)",616,Logistic Regression,0.624
+"Human, batch B agreed only (616)",616,Linear SVM,0.62
+"Human, batch B agreed only (616)",616,Complement NB,0.606
+"Human, video-disjoint (1131)",1131,Logistic Regression,0.677
+"Human, video-disjoint (1131)",1131,Linear SVM,0.671
+"Human, video-disjoint (1131)",1131,Complement NB,0.647
