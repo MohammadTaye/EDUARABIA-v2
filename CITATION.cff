@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use EDUARABIA, please cite it as below."
+title: "EDUARABIA v2: A Multi-Subject Corpus and Validated Benchmark for Sentiment and Communicative-Function Analysis of Arabic Educational YouTube Comments"
+version: 2.0.0
+date-released: 2026-12-26
+license: MIT
+type: dataset
+authors:
+  - family-names: Taye
+    given-names: Mohammad Mustafa
+    affiliation: "Philadelphia University, Amman, Jordan"
+    email: mtaye@philadelphia.edu.jo
+    orcid: "https://orcid.org/0009-0000-9248-7423"
+keywords:
+  - Arabic NLP
+  - sentiment analysis
+  - educational data mining
+  - YouTube comments
+  - dataset

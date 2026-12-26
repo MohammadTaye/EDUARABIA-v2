@@ -1,0 +1,23 @@
+# secrets — never commit API keys or the pseudonymisation salt
+.env
+*.env
+*secret*
+*KEY*
+*DO_NOT_SEND*
+*COORDINATOR*
+
+# comment texts (YouTube ToS): keep local
+data/texts.csv
+notebooks/train_human.csv
+notebooks/test_gold.csv
+
+# collector caches and private outputs
+eduarabia_v2/
+raw_comments/
+*.jsonl
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
